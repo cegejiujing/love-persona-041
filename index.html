@@ -1880,6 +1880,25 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */</style>
+<style id="cg-wide-20261215">/* 横屏兼容 2026-12-15：仅 min-width:900px，手机端不变 */
+@media (min-width:900px){
+ .screen{max-width:1020px;padding-left:48px;padding-right:48px}
+ #cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px;align-items:center}
+ #cover .mast{grid-column:1/-1}
+ .cover-head,#cover .cta-row,#cover .cover-note,#cover .local-row{grid-column:1}
+ #cover .env{grid-column:2;grid-row:2/span 4;max-width:460px;margin-inline:auto;width:100%}
+ #cover .colophon{grid-column:1/-1}
+ .qhead{max-width:720px}
+ #options.slips{grid-template-columns:1fr 1fr;gap:12px}
+ #options .slip{height:100%}
+ .screen--result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:start}
+ .screen--result .mast{grid-column:1/-1}
+ #result-letter{grid-column:1}
+ #result-free{grid-column:2}
+ #report-more{grid-column:1/-1;max-width:760px;margin-inline:auto;width:100%}
+ .screen--result .result-actions,.screen--result .colophon{grid-column:1/-1}
+}
+</style>
 </head>
 <body>
   <main id="main">
