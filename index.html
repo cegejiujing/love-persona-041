@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4eee6">
-  <title>测你的恋爱人格 · 测个究竟</title>
+  <title>测你的恋爱人格 · 别处来信</title>
   <meta name="description" content="四十个相处场景，读懂你在恋爱里的样子，附一份完整使用说明。">
-  <meta property="og:title" content="测你的恋爱人格 · 测个究竟">
+  <meta property="og:title" content="测你的恋爱人格 · 别处来信">
   <meta property="og:description" content="四十个相处场景，读懂你在恋爱里的样子，附一份完整使用说明。">
   <link rel="icon" href="data:,">
   <link rel="preload" as="image" href="assets/illustrations/cover.webp" type="image/webp">
@@ -1380,15 +1380,6 @@ a{color:inherit}
   border-top:2px solid color-mix(in srgb,var(--seal) 55%,transparent);
   border-bottom:1px solid color-mix(in srgb,var(--seal) 30%,transparent);
 }
-.share-block__label{
-  margin-top:4px;color:var(--ink-soft);
-  font:500 11px/1 var(--sans);letter-spacing:.2em;
-}
-.share-block__text{
-  margin-top:10px;color:var(--ink);
-  font:700 19px/1.8 var(--serif);text-wrap:pretty;
-}
-.share-block__text::before,.share-block__text::after{color:var(--seal)}
 .share-block__actions{display:grid;gap:9px;margin-top:15px}
 .share-block__actions .cg-cta{width:100%;font-size:14.5px;min-height:50px}
 .share-block__status{
@@ -1606,141 +1597,36 @@ a{color:inherit}
 .result-actions .text-link{min-height:44px;font-size:12px}
 .result-actions .is-danger{color:var(--seal)}
 
-/* ===== 分享卡 ===== */
-.cg-card-stage{container-type:inline-size;width:100%;margin:0 auto}
-.cg-card{
-  --u:calc(100cqw / 1080);
-  position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;
-  background:linear-gradient(180deg,#fbf4e7,#f5ebdb);
-  color:var(--ink);
-  box-shadow:0 0 0 1px rgba(90,60,45,.14),0 14px 28px -22px rgba(60,45,15,.5);
-  font-synthesis:none;
-}
-.cg-card__rule{position:absolute;left:calc(76 * var(--u));top:0;bottom:0;width:1.4px;background:rgba(158,59,59,.26);z-index:2}
-.cg-card__lines{
-  position:absolute;left:0;right:0;top:calc(176 * var(--u));bottom:calc(140 * var(--u));z-index:0;
-  background:repeating-linear-gradient(180deg,rgba(46,38,41,.055) 0 calc(1 * var(--u)),transparent calc(1 * var(--u)) calc(56 * var(--u)));
-}
-.cg-card::before{
-  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:var(--cg-tooth) 0 0/calc(220 * var(--u)) repeat;
-  mix-blend-mode:soft-light;opacity:.52;
-}
-.cg-card__corners{
-  position:absolute;inset:calc(40 * var(--u));z-index:2;pointer-events:none;
-  background:
-    linear-gradient(var(--gold-mid),var(--gold-mid)) left top/calc(54 * var(--u)) calc(3 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) left top/calc(3 * var(--u)) calc(54 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) right top/calc(54 * var(--u)) calc(3 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) right top/calc(3 * var(--u)) calc(54 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) left bottom/calc(54 * var(--u)) calc(3 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) left bottom/calc(3 * var(--u)) calc(54 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) right bottom/calc(54 * var(--u)) calc(3 * var(--u)) no-repeat,
-    linear-gradient(var(--gold-mid),var(--gold-mid)) right bottom/calc(3 * var(--u)) calc(54 * var(--u)) no-repeat;
-}
-.cg-card__seal{
-  position:absolute;left:calc(746 * var(--u));top:0;z-index:2;
-  width:calc(64 * var(--u));height:calc(128 * var(--u));
-  transform:rotate(-2.6deg);transform-origin:50% 0;
-  filter:drop-shadow(0 1px 1px rgba(60,35,30,.16));
-}
-.cg-card__sealsvg{width:100%;height:100%;display:block}
-.cg-card__head{
-  position:absolute;left:calc(96 * var(--u));right:calc(96 * var(--u));top:calc(48 * var(--u));z-index:2;
-  display:flex;align-items:baseline;justify-content:space-between;gap:calc(20 * var(--u));
-  padding-bottom:calc(36 * var(--u));
-  border-bottom:max(1px,calc(1 * var(--u))) solid var(--rule);
-  color:var(--ink-soft);
-  font:500 calc(22 * var(--u))/1 var(--sans);letter-spacing:.28em;
-}
-.cg-card__plate{
-  position:absolute;left:calc(120 * var(--u));top:calc(112 * var(--u));z-index:2;
-  width:calc(840 * var(--u));height:calc(560 * var(--u));
-  margin:0;padding:calc(8 * var(--u));
-  border:max(1px,calc(1.4 * var(--u))) solid rgba(46,38,41,.24);
-  background:#f6ecdd;
-}
-.cg-card__plate::after{
-  content:"";position:absolute;inset:calc(8 * var(--u));pointer-events:none;
-  box-shadow:inset 0 0 0 max(1px,calc(1 * var(--u))) rgba(46,38,41,.08);
-}
-.cg-card__plate svg,.cg-card__plate img{width:100%;height:100%;object-fit:cover;display:block}
-.cg-card__plate figcaption{
-  position:absolute;right:calc(2 * var(--u));top:calc(100% + 8 * var(--u));
-  color:var(--ink-soft);font:500 calc(24 * var(--u))/1 var(--sans);letter-spacing:.2em;
-}
-.cg-card__name{
-  position:absolute;left:calc(96 * var(--u));top:calc(var(--title-top) * var(--u));z-index:2;
-  width:calc(888 * var(--u));margin:0;
-  color:var(--ink);
-  font:900 calc(var(--title-size) * var(--u))/1.16 var(--serif);
-  letter-spacing:.01em;
-}
-.cg-card__name span{display:block}
-.cg-card__sub{
-  position:absolute;left:calc(96 * var(--u));top:calc(var(--sub-top) * var(--u));z-index:2;
-  display:flex;align-items:center;gap:calc(18 * var(--u));
-  width:calc(888 * var(--u));height:calc(40 * var(--u));margin:0;
-  color:var(--seal);font:700 calc(34 * var(--u))/calc(40 * var(--u)) var(--sans);letter-spacing:.24em;
-}
-.cg-card__sub i{flex:1;height:max(1px,calc(1 * var(--u)));background:rgba(158,59,59,.32)}
-.cg-card__tags{
-  position:absolute;left:calc(96 * var(--u));top:calc(var(--tags-top) * var(--u));z-index:2;
-  display:flex;align-items:center;width:calc(888 * var(--u));height:calc(60 * var(--u));
-  margin:0;padding:0;list-style:none;
-  border-top:max(1px,calc(1 * var(--u))) solid var(--rule);
-  border-bottom:max(1px,calc(1 * var(--u))) solid var(--rule);
-  color:var(--ink-soft);font:500 calc(30 * var(--u))/1 var(--sans);letter-spacing:.0667em;
-}
-.cg-card__tags li{
-  display:flex;align-items:center;
-  padding:0 calc(22 * var(--u)) 0 0;
-}
-.cg-card__tags li + li{
-  border-left:max(1px,calc(1 * var(--u))) solid var(--rule);
-  padding-left:calc(22 * var(--u));
-}
-.cg-card__quote{
-  position:absolute;left:calc(96 * var(--u));top:calc(var(--quote-top) * var(--u));z-index:2;
-  width:calc(888 * var(--u));margin:0;
-  color:var(--ink);
-  font:700 calc(46 * var(--u))/calc(69 * var(--u)) var(--serif);
-  letter-spacing:.022em;
-}
-.cg-card__quote span{display:block;white-space:nowrap}
-.cg-card__portrait{
-  position:absolute;left:calc(96 * var(--u));top:calc(var(--portrait-top) * var(--u));z-index:2;
-  width:calc(888 * var(--u));margin:0;
-  color:var(--ink-soft);
-  font:400 calc(30 * var(--u))/calc(45 * var(--u)) var(--sans);
-  letter-spacing:.033em;text-wrap:pretty;
-}
-.cg-card__foot{
-  position:absolute;left:calc(96 * var(--u));right:calc(96 * var(--u));top:calc(1290 * var(--u));z-index:2;
-  display:flex;align-items:flex-end;justify-content:space-between;gap:calc(24 * var(--u));
-  padding-top:calc(14 * var(--u));
-  border-top:max(1px,calc(1 * var(--u))) solid var(--rule);
-}
-.cg-card__mark b{
-  display:block;color:var(--ink);
-  font:700 calc(26 * var(--u))/calc(34 * var(--u)) var(--sans);letter-spacing:.14em;
-}
-.cg-card__mark span{
-  display:block;margin-top:calc(2 * var(--u));color:var(--ink-soft);
-  font:500 calc(24 * var(--u))/calc(32 * var(--u)) var(--sans);letter-spacing:.04em;
-}
-.cg-card__mark em{
-  display:block;margin-top:calc(3 * var(--u));color:var(--ink-soft);font-style:normal;
-  font:400 calc(22 * var(--u))/calc(30 * var(--u)) var(--sans);letter-spacing:.06em;
-}
-.cg-card__stamp{
-  flex:none;display:grid;place-items:center;
-  width:calc(88 * var(--u));height:calc(88 * var(--u));
-  background:var(--seal);color:#fbf1e2;
-  font:900 calc(42 * var(--u))/1 var(--serif);
-  transform:rotate(-3deg);
-  box-shadow:inset 0 0 0 calc(4 * var(--u)) var(--seal),inset 0 0 0 calc(6 * var(--u)) rgba(251,241,226,.7);
-}
+
+.card-thumb__art img,.card-dialog__body img{display:block;width:100%;aspect-ratio:3/4;box-shadow:0 2px 5px #56351830}
+.progress{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.progress progress{width:100%;min-width:0}
+#chapter-note{color:var(--seal);font:700 13px/1.6 var(--serif);margin-bottom:10px;text-wrap:pretty}
+#result-letter{min-height:0;container-type:inline-size}
+#result-seal{width:29px;height:58px}
+#result-art{padding:5px;margin:15px auto 0;width:min(100%,calc(57svh + 12px))}
+#result-art img{display:block;aspect-ratio:3/2}
+#result-title{font-size:min(44px,11.8cqi);text-align:center;margin-top:19px}
+#result-sub{justify-content:center;letter-spacing:.16em}
+#result-sub::before{content:"";flex:1;height:1px;background:#a8453f52}
+#result-tags{justify-content:center;gap:3cqi;border:0;margin-top:19px}
+#result-tags span{font:700 min(14px,4.4cqi)/1.25 var(--serif);color:var(--seal);letter-spacing:.04em;
+ padding:6px 2.6cqi;background:#eedac455;border:1px solid #a8453f99;outline:1px dotted #a8453f66;outline-offset:-4px;transform:rotate(-2deg)}
+#result-tags span:nth-child(2){transform:rotate(1deg)}
+#result-quote{border:0;padding:0;text-align:center;font-size:min(19px,5.4cqi);text-wrap:balance;margin-top:20px}
+#result-letter .a-foot{align-items:center;gap:7px;margin-top:18px}
+#result-letter .sig{margin-left:auto;letter-spacing:.12em}
+.rating{font:700 14px/1.4 var(--serif)}
+.rating small{display:block;font:400 10px/1.6 var(--sans);color:var(--ink-soft);letter-spacing:.09em}
+#stars{display:inline-flex;gap:2px;margin-left:7px;vertical-align:-2px;color:var(--seal)}
+#stars i{width:14px;height:14px;clip-path:polygon(50% 0,63% 35%,100% 38%,72% 62%,80% 100%,50% 79%,20% 100%,28% 62%,0 38%,37% 35%)}
+.pairing{margin-top:18px;padding:19px 0;display:grid;grid-template-columns:1fr 1fr;border-block:3px double var(--rule);text-align:center}
+.pairing p{font:500 12px/1.6 var(--sans);color:var(--seal);letter-spacing:.12em}
+.pairing p+p{border-left:1px solid var(--rule)}
+.pairing b{display:block;font:700 19px/1.6 var(--serif);color:var(--ink);letter-spacing:.04em}
+#report-more summary{cursor:pointer;padding:18px 0;font:700 18px/1.5 var(--serif);border-bottom:1px solid var(--rule)}
+#report-more details{margin-top:16px}
+#share{margin-top:16px}
 
 /* ===== 对话框 ===== */
 .sheet-dialog{
@@ -1904,7 +1790,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <main id="main">
     <section id="cover" class="screen screen--cover" aria-labelledby="cover-title">
       <header class="mast">
-        <span class="mast__brand">测个究竟</span>
+        <span class="mast__brand">别处来信</span>
         <span class="mast__object">封缄情书</span>
       </header>
 
@@ -1921,7 +1807,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <span class="to-n">你</span>
           </div>
           <div class="env__rules" aria-hidden="true"><i></i><i></i></div>
-          <span class="env__from">测个究竟</span>
+          <span class="env__from">别处来信</span>
         </div>
         <div class="env__flap" aria-hidden="true">
           <span></span>
@@ -1946,7 +1832,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <footer class="colophon">
         <hr class="colophon__rule">
         <div class="colophon__line">
-          <span class="colophon__brand">测个究竟</span>
+          <span class="colophon__brand">别处来信</span>
         </div>
       </footer>
     </section>
@@ -1957,11 +1843,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <span class="qfolio"><b id="qno">Q01</b><span>/ 40</span></span>
       </header>
       <div class="progress">
-        <progress class="cg-ticks" id="ticks" max="40" value="0" aria-label="已答 0 / 40">0 / 40</progress>
+        <progress class="cg-ticks" max="10" value="0"></progress><progress class="cg-ticks" max="10" value="0"></progress><progress class="cg-ticks" max="10" value="0"></progress><progress class="cg-ticks" max="10" value="0"></progress>
       </div>
 
       <form class="qbody" id="question-form" novalidate>
         <div class="qhead">
+          <p id="chapter-note" hidden></p>
           <p class="qscene" id="scene"></p>
           <h2 class="qstem" id="stem" tabindex="-1"></h2>
           <p class="qhint" id="answer-hint" hidden>按最近一段时间的常见表现选一项。选完不会自动跳题，之后还能回来改。</p>
@@ -1981,7 +1868,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
     <section id="check" class="screen screen--check" aria-labelledby="check-title" hidden>
       <header class="mast">
-        <span class="mast__brand">测个究竟</span>
+        <span class="mast__brand">别处来信</span>
         <span class="mast__object">封缄情书</span>
       </header>
 
@@ -2014,18 +1901,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <footer class="colophon">
         <hr class="colophon__rule">
         <div class="colophon__line">
-          <span class="colophon__brand">测个究竟</span>
+          <span class="colophon__brand">别处来信</span>
         </div>
       </footer>
     </section>
 
     <section id="result" class="screen screen--result" aria-labelledby="result-title" hidden>
       <header class="mast">
-        <span class="mast__brand">测个究竟</span>
+        <span class="mast__brand">别处来信</span>
         <span class="mast__object">封缄情书</span>
       </header>
 
-      <article class="sheet letter letter--hero" id="result-letter">
+      <article class="sheet letter letter--hero" id="result-letter" data-share-zone>
         <span class="margin-rule" aria-hidden="true"></span>
         <span class="sheet__crease" aria-hidden="true"></span>
         <span class="letter__seal" id="result-seal" aria-hidden="true"></span>
@@ -2033,15 +1920,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <span>启封</span>
           <span class="no__to">致你</span>
         </div>
+        <figure class="a-plate" id="result-art" aria-label="线描图版"></figure>
         <h2 class="a-name" id="result-title" tabindex="-1"></h2>
         <p class="a-sub" id="result-sub"></p>
-        <p class="a-second" id="result-second" hidden></p>
         <div class="a-tags" id="result-tags"></div>
-        <figure class="a-plate" id="result-art" aria-label="线描图版"></figure>
-        <p class="a-portrait" id="result-portrait"></p>
         <blockquote class="a-quote" id="result-quote" hidden></blockquote>
         <div class="a-foot">
-          <span class="sig">测个究竟</span>
+          <div class="rating">黏人指数<span id="stars" role="img"></span><small>编辑部主观指数</small></div>
+          <span class="sig">别处来信</span>
           <span class="seal-mini" aria-hidden="true">缄</span>
         </div>
       </article>
@@ -2059,7 +1945,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <footer class="colophon result-colophon">
         <hr class="cg-rule-double">
         <div class="result-colophon__line">
-          <b>测个究竟</b>
+          <b>别处来信</b>
           <span>封缄情书 · 恋爱人格</span>
         </div>
       </footer>
@@ -2318,7 +2204,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
   <script>
 "use strict";
-const embeddedData = [[{"questionId":"Q01","chapterId":"C1","chapter":"开始靠近","scene":"让喜欢被看见","primaryDimension":"D2","stem":"你想让喜欢的人知道「我在意你」，最自然的做法是？","conditional":false,"options":[{"optionId":"Q01_A","text":"记住对方提过的一件小事，顺手帮着办了。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用具体的照顾传达在意。"},{"optionId":"Q01_B","text":"把喜欢和欣赏挑明，认真说给对方听。","scoreMap":{"D2":2},"isInfoState":false,"reason":"直接用语言说出喜欢。"},{"optionId":"Q01_C","text":"空出半天，陪对方去办一直想办的事。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用整块时间表达在意。"},{"optionId":"Q01_D","text":"聊天时说说自己的近况，也接着聊对方的事。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用分享和接话维持联系。"}]},{"questionId":"Q02","chapterId":"C1","chapter":"开始靠近","scene":"小误会","primaryDimension":"D4","stem":"关系里出现小误会时，你通常希望怎么处理？","conditional":false,"options":[{"optionId":"Q02_A","text":"先自己理一理，再找时间完整谈。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"留出完整的整理时间。"},{"optionId":"Q02_B","text":"趁现在把各自的意思说一遍，看看差在哪儿。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在当次把话对清楚。"},{"optionId":"Q02_C","text":"先倒杯水缓一下，坐回来就接着聊。","scoreMap":{"D4":1},"isInfoState":false,"reason":"用一个小动作缓和气氛，仍在当次续谈。"},{"optionId":"Q02_D","text":"先约好什么时候谈，等情绪落一点再说。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"明确回谈时间，留出整理空间。"}]},{"questionId":"Q03","chapterId":"C1","chapter":"开始靠近","scene":"主动联系喜欢的人","primaryDimension":"D1","stem":"你听到一首歌，想起最近有好感的人。你更可能怎么开始这次联系？","conditional":false,"options":[{"optionId":"Q03_A","text":"把歌发过去，顺口问对方最近在听什么。","scoreMap":{"D1":1},"isInfoState":false,"reason":"给出低压力的主动开场。"},{"optionId":"Q03_B","text":"先存下来，等更熟一点再找机会分享。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"等熟悉感增加后再发起联系。"},{"optionId":"Q03_C","text":"先记下歌名，等见面时当面提起。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"不急着发起，留到见面再说。"},{"optionId":"Q03_D","text":"发歌过去，顺势问对方周末要不要一起去听现场。","scoreMap":{"D1":2},"isInfoState":false,"reason":"从联系主动走到见面邀请。"}]},{"questionId":"Q04","chapterId":"C1","chapter":"开始靠近","scene":"下次见面的确定感","primaryDimension":"D5","stem":"见过几次以后，什么最能让你觉得「对方也想继续见面」？","conditional":false,"options":[{"optionId":"Q04_A","text":"对方提过下次想做的事，后来真的排进了日程。","scoreMap":{"D5":-1},"isInfoState":false,"reason":"看一次明确的落实。"},{"optionId":"Q04_B","text":"告别时听对方说一句「下次还想见你」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句明确的继续意愿。"},{"optionId":"Q04_C","text":"听对方说还想再见，也说下次打算怎么约。","scoreMap":{"D5":2},"isInfoState":false,"reason":"听到意愿和具体打算。"},{"optionId":"Q04_D","text":"不用每次都说，但约过的几次见面都真的发生了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"从多次履约累积确定感。"}]},{"questionId":"Q05","chapterId":"C1","chapter":"开始靠近","scene":"第一次单独约见","primaryDimension":"D1","stem":"你们之前总是一群人见面，最近发现都爱逛书店。想单独相处时，你更可能怎么做？","conditional":false,"options":[{"optionId":"Q05_A","text":"再一起参加几次活动，等熟悉了再提单独见。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"在改变相处方式前多积累接触。"},{"optionId":"Q05_B","text":"问对方下次活动前，要不要先一起逛一会儿。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动创造短时单独相处。"},{"optionId":"Q05_C","text":"直接约一个两人都方便的周末，去逛书店。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动提出一次专门的约会。"},{"optionId":"Q05_D","text":"等下次活动散场顺路，问要不要多走一段。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"借自然延长的机会试一小步。"}]},{"questionId":"Q06","chapterId":"C1","chapter":"开始靠近","scene":"第一次说欣赏","primaryDimension":"D2","stem":"对方在聚会上讲了一件很用心的事，你想让对方知道你欣赏这一点。你更常怎么做？","conditional":false,"options":[{"optionId":"Q06_A","text":"告诉对方具体哪个细节打动了你，再说为什么。","scoreMap":{"D2":2},"isInfoState":false,"reason":"完整说出看见的细节与欣赏。"},{"optionId":"Q06_B","text":"把这件事用得上的资料找来，顺手发给对方。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用找资料的小帮忙表达关注。"},{"optionId":"Q06_C","text":"下次对方再做这件事时，留出时间搭把手。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"偏向投入时间和实际行动。"},{"optionId":"Q06_D","text":"散场时说一句「你讲那段的时候特别有意思」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"给出简短、对事的口头肯定。"}]},{"questionId":"Q07","chapterId":"C1","chapter":"开始靠近","scene":"周末怎么分","primaryDimension":"D3","stem":"这周末你们可以见面，也各有惦记的事。怎么安排最舒服？","conditional":false,"options":[{"optionId":"Q07_A","text":"各忙各的，抽空见面吃顿饭。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"共享一顿饭，其余留给个人安排。"},{"optionId":"Q07_B","text":"两天各留一段一起过，自己的事穿插着做。","scoreMap":{"D3":2},"isInfoState":false,"reason":"两天都有固定在一起的片段。"},{"optionId":"Q07_C","text":"一起过半天，另一天晚上再通个短电话。","scoreMap":{"D3":1},"isInfoState":false,"reason":"一次集中共享加简短跨日联系。"},{"optionId":"Q07_D","text":"这周先不见，各自把手里的事做完。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"整周各自安排，见面留到以后。"}]},{"questionId":"Q08","chapterId":"C1","chapter":"开始靠近","scene":"一起见朋友","primaryDimension":"D1","stem":"对方说下次朋友小聚想带你去。你通常会怎么接？","conditional":false,"options":[{"optionId":"Q08_A","text":"去这一次，也提议下回一起见你的朋友。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动把彼此的生活圈排上日程。"},{"optionId":"Q08_B","text":"想先多几次两个人相处，之后再约见朋友。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"在变动场景前优先加深熟悉感。"},{"optionId":"Q08_C","text":"先去这一次，回来再看想不想有下次。","scoreMap":{"D1":1},"isInfoState":false,"reason":"当下试一小步，后续留到以后。"},{"optionId":"Q08_D","text":"先问都有谁、聊什么，再决定去不去。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"先了解情况，再决定是否进入。"}]},{"questionId":"Q09","chapterId":"C1","chapter":"开始靠近","scene":"社交媒体与合照","primaryDimension":"D5","stem":"如果你们要一起发一张合照，什么更能让你心里有底？","conditional":true,"options":[{"optionId":"Q09_A","text":"听对方说为什么想发这张合照、打算给谁看。","scoreMap":{"D5":2},"isInfoState":false,"reason":"从清楚的发布意图和范围获得确定感。"},{"optionId":"Q09_B","text":"看你们以前说好怎么发，是不是都做到了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"看过往约定是否被兑现。"},{"optionId":"Q09_C","text":"还没遇到过要一起发合照的情况，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"没有可参照的共同发布经验。"},{"optionId":"Q09_D","text":"听对方说「我们两个都同意了再发」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句清楚的发照片约定就能提供底气。"}]},{"questionId":"Q10","chapterId":"C1","chapter":"开始靠近","scene":"下一次怎么约","primaryDimension":"D1","stem":"你们已经见过几次，都说还想见。下一次你会怎么安排？","conditional":false,"options":[{"optionId":"Q10_A","text":"先约回上次那家店，熟一点再换新活动。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"先延续熟悉的相处方式，后续再尝试新活动。"},{"optionId":"Q10_B","text":"提一个新活动，顺便给两个日子让对方挑。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动创造更进一步的共同体验。"},{"optionId":"Q10_C","text":"提出一个新活动，先看对方愿不愿意试。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动开新选项，暂不落到时间。"},{"optionId":"Q10_D","text":"先维持平常聊天，见面等两边都空出来。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"把推进留到双方都空下来时。"}]},{"questionId":"Q11","chapterId":"C2","chapter":"日常相处","scene":"忙碌期维系","primaryDimension":"D3","stem":"临时忙一周，见面比平时少。你会倾向怎样维系联系？","conditional":false,"options":[{"optionId":"Q11_A","text":"每天都留一小段通话或互发消息的时间。","scoreMap":{"D3":2},"isInfoState":false,"reason":"愿意高频留给彼此一段时间。"},{"optionId":"Q11_B","text":"挑两天聊近况，其余晚上各自安排。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"少量联络配较多个人安排。"},{"optionId":"Q11_C","text":"先约好忙完再见，这周各自忙手头的事。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"把共享移到忙完，保留连续留白。"},{"optionId":"Q11_D","text":"每天忙完发条语音，想到什么就说两句。","scoreMap":{"D3":1},"isInfoState":false,"reason":"每天留一点异步联络，无需一起腾出时段。"}]},{"questionId":"Q12","chapterId":"C2","chapter":"日常相处","scene":"准备普通约会","primaryDimension":"D2","stem":"出门赴约前，你想让对方知道你挺期待见面的。你更常怎么做？","conditional":false,"options":[{"optionId":"Q12_A","text":"发条消息说「想到等会儿能见你，我就开心」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用简短语言表达期待。"},{"optionId":"Q12_B","text":"把对方上回说想吃的小点心买上，见面时递过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"把记下的细节转为照顾。"},{"optionId":"Q12_C","text":"告诉对方，你为什么特别期待今天的安排。","scoreMap":{"D2":2},"isInfoState":false,"reason":"把期待与理由都明白说出。"},{"optionId":"Q12_D","text":"提前查好路线和天气，出门时把安排发给对方。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"通过准备小细节传达在意。"}]},{"questionId":"Q13","chapterId":"C2","chapter":"日常相处","scene":"对方说有点累","primaryDimension":"D2","stem":"对方说「今天有点累」，也说手头的事能自己处理。你想关心一下，会怎么做？","conditional":false,"options":[{"optionId":"Q13_A","text":"约好送份晚饭过去，到门口递给对方就走。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用实际照顾表达，同时留出空间。"},{"optionId":"Q13_B","text":"发条语音说「今天挺累吧，想聊的话我在」。","scoreMap":{"D2":2},"isInfoState":false,"reason":"说出关心，也表示自己愿意听。"},{"optionId":"Q13_C","text":"发句「辛苦了，今晚好好歇会儿」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用一句话回应对方刚说的疲惫。"},{"optionId":"Q13_D","text":"问一句缺什么，顺手带过去。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"把关心落在一件可交接的小事。"}]},{"questionId":"Q14","chapterId":"C2","chapter":"日常相处","scene":"对方需要独处","primaryDimension":"D3","stem":"对方说今晚想一个人待会儿。你更想怎么保持联系？","conditional":false,"options":[{"optionId":"Q14_A","text":"今晚就各自安排，明天有空再联系。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"整晚分开，隔天再恢复联系。"},{"optionId":"Q14_B","text":"晚点发句「你要是想聊了，我有空」。","scoreMap":{"D3":1},"isInfoState":false,"reason":"在当晚留出一个可由对方接上的联系机会。"},{"optionId":"Q14_C","text":"等对方想见你了，再一起待一会儿。","scoreMap":{"D3":2},"isInfoState":false,"reason":"在边界之后留一段陪伴。"},{"optionId":"Q14_D","text":"各过各的，睡前发一句「晚安」。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"只有极短联系，主要各自安排。"}]},{"questionId":"Q15","chapterId":"C2","chapter":"日常相处","scene":"临时不舒服时的照顾","primaryDimension":"D2","stem":"你们今晚本来约好了见面，对方说有点不舒服，想早点休息。你更自然的回应是？","conditional":false,"options":[{"optionId":"Q15_A","text":"先说「今天好好歇着，明早我再问你好点没」。","scoreMap":{"D2":2},"isInfoState":false,"reason":"直接说出关心，并约个方便的问候时间。"},{"optionId":"Q15_B","text":"问对方要不要吃点东西，方便的话就送过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用送吃的这件事表达关心。"},{"optionId":"Q15_C","text":"睡前发条消息，问问有没有好一点。","scoreMap":{"D2":1},"isInfoState":false,"reason":"一句简短的关心，不占对方时间。"},{"optionId":"Q15_D","text":"把晚上的安排推到改天，让对方先休息。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用改约这个动作给对方留出休息时间。"}]},{"questionId":"Q16","chapterId":"C2","chapter":"日常相处","scene":"异地或连续错班","primaryDimension":"D3","stem":"几天都只能错开时间，碰不上面。你更愿意怎么安排这几天的相处？","conditional":false,"options":[{"optionId":"Q16_A","text":"有空就互留一条语音，一天里能接上好几回。","scoreMap":{"D3":2},"isInfoState":false,"reason":"增加分散在日常里的连接频率。"},{"optionId":"Q16_B","text":"先各过各的，等都空了再好好聊一次。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"接受几天低联系、集中一次共享。"},{"optionId":"Q16_C","text":"这几天挑个空档说下近况，其余等见面聊。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"留少量联系，同时保留各自生活。"},{"optionId":"Q16_D","text":"每天固定一个短时段，哪怕只说十分钟。","scoreMap":{"D3":1},"isInfoState":false,"reason":"用一个稳定的小窗口保持连接。"}]},{"questionId":"Q17","chapterId":"C2","chapter":"日常相处","scene":"普通约会当天分工","primaryDimension":"D6","stem":"你们打算吃完饭去逛展，订位和买票都还没做。你更习惯怎么配合？","conditional":false,"options":[{"optionId":"Q17_A","text":"两件都放在共同清单上，谁先腾出手谁往下做。","scoreMap":{"D6":2},"isInfoState":false,"reason":"按当下空档灵活接手。"},{"optionId":"Q17_B","text":"开头就分好谁订位、谁买票，分别做完说一声。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"先定分工，各自收完一件。"},{"optionId":"Q17_C","text":"照上次的分工各做一件，需要时提醒一声。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"沿用既定分工，靠提醒推进。"},{"optionId":"Q17_D","text":"先各接自己熟的那件，忙不过来再换手。","scoreMap":{"D6":1},"isInfoState":false,"reason":"以熟悉度起步，视当时的忙闲调整主责。"}]},{"questionId":"Q18","chapterId":"C2","chapter":"日常相处","scene":"同桌各忙各的","primaryDimension":"D3","stem":"一个空闲晚上，你们都想看点自己的东西。你最喜欢的安排是什么？","conditional":false,"options":[{"optionId":"Q18_A","text":"各找各舒服的地方，明天再交换看到的东西。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"保留整晚个人空间。"},{"optionId":"Q18_B","text":"坐在同一张桌前各看各的，中间一起休息几次。","scoreMap":{"D3":2},"isInfoState":false,"reason":"在日常碎片里多段共享。"},{"optionId":"Q18_C","text":"先各自看自己的，睡前再碰头说一两句。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"大部分留给个人，只短暂会合。"},{"optionId":"Q18_D","text":"先一起坐会儿，再各找舒服的地方接着看。","scoreMap":{"D3":1},"isInfoState":false,"reason":"保留一段共享，其后各自安排。"}]},{"questionId":"Q19","chapterId":"C2","chapter":"日常相处","scene":"纪念日的确认","primaryDimension":"D5","stem":"如果你们有一个都想记下的日子，什么更容易让你觉得这段关系被放在心上？","conditional":true,"options":[{"optionId":"Q19_A","text":"每年固定做同一件事，一次都没落下。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"靠反复履行共同约定确认投入。"},{"optionId":"Q19_B","text":"听对方说为什么记得这一天、现在怎么看你们。","scoreMap":{"D5":2},"isInfoState":false,"reason":"重视清楚表达当下的关系意义。"},{"optionId":"Q19_C","text":"还没有需要记下的纪念日，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少可参照的纪念日经验。"},{"optionId":"Q19_D","text":"听对方说一句「今年我也想跟你一起过」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句清楚的过纪念日意愿就能提供确定感。"}]},{"questionId":"Q20","chapterId":"C2","chapter":"日常相处","scene":"收到夸奖后的回应","primaryDimension":"D2","stem":"对方认真夸了你一个小习惯。你也想让对方知道你平时有留意，会怎么回应？","conditional":false,"options":[{"optionId":"Q20_A","text":"下次见面时，把对方惦记的小东西顺手带上。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用具体动作回接这份关注。"},{"optionId":"Q20_B","text":"告诉对方那句夸奖为什么让你高兴，也说你欣赏什么。","scoreMap":{"D2":2},"isInfoState":false,"reason":"清楚回传感受与具体欣赏。"},{"optionId":"Q20_C","text":"回去把对方提过、你们说好要帮的事办了。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"通过完成一件说好的事回应对方的关注。"},{"optionId":"Q20_D","text":"当下夸一句对方做过、你一直记得的小事。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用短而具体的语言互相接住。"}]},{"questionId":"Q21","chapterId":"C3","chapter":"变化与摩擦","scene":"一句话听起来太急","primaryDimension":"D4","stem":"你刚说了句「现在就走吧」，对方说听起来像在催。你更自然的第一步是什么？","conditional":false,"options":[{"optionId":"Q21_A","text":"先各自缓一会儿，等能说清原意时再回来讲。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"偏好留出完整整理窗口。"},{"optionId":"Q21_B","text":"当场问是哪儿听起来急，也说清自己想说啥。","scoreMap":{"D4":2},"isInfoState":false,"reason":"直接在当次核对两种理解。"},{"optionId":"Q21_C","text":"先把语气放缓，说句「我刚说急了」，接着聊。","scoreMap":{"D4":1},"isInfoState":false,"reason":"先缓和语气，仍在现场说下去。"},{"optionId":"Q21_D","text":"先说明自己想缓一缓，并约晚一点把这句说完。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"定回谈时间，留出较长整理空间。"}]},{"questionId":"Q22","chapterId":"C3","chapter":"变化与摩擦","scene":"聚会上插不上话","primaryDimension":"D4","stem":"聚会上，对方和刚认识的人聊了好一会儿，你一直没插上话。要是想提这件事，你会怎么做？","conditional":false,"options":[{"optionId":"Q22_A","text":"先和旁边的人聊，回去再跟对方提一句。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"把这件事留到聚会后再简短提起。"},{"optionId":"Q22_B","text":"当场找个空当，说你刚才有点插不上话。","scoreMap":{"D4":2},"isInfoState":false,"reason":"当次直接说出自己的处境。"},{"optionId":"Q22_C","text":"先不打断，回去后想清楚再约时间聊。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把辨认感受和组织语言放到开口之前。"},{"optionId":"Q22_D","text":"先加入聊天，过一会儿找个空当提一下。","scoreMap":{"D4":1},"isInfoState":false,"reason":"短暂缓冲后，仍在当次开口。"}]},{"questionId":"Q23","chapterId":"C3","chapter":"变化与摩擦","scene":"恢复见面节奏","primaryDimension":"D1","stem":"原本见面挺规律，最近因为行程少见了几次。现在都有空了，你更常怎么做？","conditional":false,"options":[{"optionId":"Q23_A","text":"直接发两个见面日期，问对方哪天方便。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动重开相处节奏。"},{"optionId":"Q23_B","text":"保持平常聊天，到聊起共同活动时再约。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"借对话里自然出现的契机安排。"},{"optionId":"Q23_C","text":"先聊聊最近的生活，等找回原来的节奏再约。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"先重新积累对节奏的把握。"},{"optionId":"Q23_D","text":"问一句「这周要不要见一面」，等对方接。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动给出一个可回应的提议。"}]},{"questionId":"Q24","chapterId":"C3","chapter":"变化与摩擦","scene":"聊天里出现不舒服的玩笑","primaryDimension":"D4","stem":"对方开了个玩笑，你听完觉得不太舒服，想把自己的感受说明白。你会选什么时候说？","conditional":false,"options":[{"optionId":"Q24_A","text":"先顺着话题聊完，晚点单独和对方讲。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"暂缓到私下，先完成整理。"},{"optionId":"Q24_B","text":"先问一句「你刚是怎么想的」，再说感受。","scoreMap":{"D4":1},"isInfoState":false,"reason":"当场核对一下语境，再说感受。"},{"optionId":"Q24_C","text":"当下就说「这句我听着有点不舒服」。","scoreMap":{"D4":2},"isInfoState":false,"reason":"趁语境仍在直接描述感受。"},{"optionId":"Q24_D","text":"先想清具体哪一句和原因，再另约时间细说。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把辨认感受放到开口之前。"}]},{"questionId":"Q25","chapterId":"C3","chapter":"变化与摩擦","scene":"改约后的再确认","primaryDimension":"D5","stem":"约好的见面要改时间。什么最能让你放心，你们还会见？","conditional":false,"options":[{"optionId":"Q25_A","text":"听对方说明还想见，也讲清这次改约怎么办。","scoreMap":{"D5":2},"isInfoState":false,"reason":"清楚的意愿和处理说明最能给确定感。"},{"optionId":"Q25_B","text":"想到前几次改约后来都见上了，心里就有底。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"用一段时间内兑现的记录判断。"},{"optionId":"Q25_C","text":"听对方说一句「下周我来定」，先有个准信。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句带主动的准信先给方向。"},{"optionId":"Q25_D","text":"看到新时间已经排进两个人的日程。","scoreMap":{"D5":-1},"isInfoState":false,"reason":"看当下安排已经转成实际行动。"}]},{"questionId":"Q26","chapterId":"C3","chapter":"变化与摩擦","scene":"争执后第二天","primaryDimension":"D4","stem":"你们为一项小安排争了几句，后来按说好的先停一下。第二天你更倾向什么时候续谈？","conditional":false,"options":[{"optionId":"Q26_A","text":"白天想想要说什么，约在晚上再聊。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"先约当天的时间，再留一段时间整理。"},{"optionId":"Q26_B","text":"第二天一有空就开口，接着聊昨晚的事。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在隔日条件具备时尽快续谈。"},{"optionId":"Q26_C","text":"先照常聊聊，午休有空再把昨晚的事提起来。","scoreMap":{"D4":1},"isInfoState":false,"reason":"短暂恢复日常后，当天尽早继续。"},{"optionId":"Q26_D","text":"先把昨晚的事想清楚，想好了再找时间聊。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把续谈留到自己整理好以后。"}]},{"questionId":"Q27","chapterId":"C3","chapter":"变化与摩擦","scene":"取消见面后的空档","primaryDimension":"D3","stem":"原本的约会因为场馆关门取消了，但双方都有空。你最想怎么用这段时间？","conditional":false,"options":[{"optionId":"Q27_A","text":"换个地方，半天还是一起过。","scoreMap":{"D3":2},"isInfoState":false,"reason":"把原有的大块共享时间留住。"},{"optionId":"Q27_B","text":"各自把这半天拿去做本来没空做的事。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"把意外空出的整段还给个人安排。"},{"optionId":"Q27_C","text":"一起去喝点东西，剩下的时间各自安排。","scoreMap":{"D3":1},"isInfoState":false,"reason":"保留短段共享，其他各自安排。"},{"optionId":"Q27_D","text":"先各自安排，晚一点互发一条今天的近况。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"大段独立，留极短的日常联络。"}]},{"questionId":"Q28","chapterId":"C3","chapter":"变化与摩擦","scene":"消息里的语气误差","primaryDimension":"D4","stem":"你发的一条消息让对方听出了别的语气。对方也愿意聊清楚，你更习惯怎么接？","conditional":false,"options":[{"optionId":"Q28_A","text":"先补句「我那句听起来可能有点急」，再解释。","scoreMap":{"D4":1},"isInfoState":false,"reason":"先缓和一下语气，再在当次解释。"},{"optionId":"Q28_B","text":"先写好要说的一句话，晚些时候一起核对。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"暂留整理空间，再安排核对。"},{"optionId":"Q28_C","text":"等两人都有大段时间，理清前后再从头说。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"偏向完整整理后集中回谈。"},{"optionId":"Q28_D","text":"现在就问对方怎么理解那句，也说自己的原意。","scoreMap":{"D4":2},"isInfoState":false,"reason":"当下同时核对听到的和原意。"}]},{"questionId":"Q29","chapterId":"C3","chapter":"变化与摩擦","scene":"对方换了班次","primaryDimension":"D1","stem":"对方换了班，接下来周中容易见，周末反而难约。你会怎么安排？","conditional":false,"options":[{"optionId":"Q29_A","text":"说周中也可以，等对方排完班再来约。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"表达意愿，时间交给对方排。"},{"optionId":"Q29_B","text":"现在就挑个两边都空的工作日，问能不能见。","scoreMap":{"D1":2},"isInfoState":false,"reason":"把新班表直接转成一次见面。"},{"optionId":"Q29_C","text":"先发自己的空档，日期让对方挑。","scoreMap":{"D1":1},"isInfoState":false,"reason":"先给出可行时段，由对方挑。"},{"optionId":"Q29_D","text":"先照常联系，等两边适应新作息再约。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"先维持原节奏，再谈调整。"}]},{"questionId":"Q30","chapterId":"C3","chapter":"变化与摩擦","scene":"修复一件忘记的小事","primaryDimension":"D2","stem":"你忘了把对方要的书带来，对方说下次再带就好。你想补点什么？","conditional":false,"options":[{"optionId":"Q30_A","text":"说声抱歉，再聊起对方提过想看的那一段。","scoreMap":{"D2":2},"isInfoState":false,"reason":"把在意的细节说清楚。"},{"optionId":"Q30_B","text":"回去先把书放进包里，下次出门直接带上。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用一个准备动作接住先前的事。"},{"optionId":"Q30_C","text":"问对方什么时候方便，提前把书送过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"直接补做能兑现的具体行动。"},{"optionId":"Q30_D","text":"说一句「我记着这本书，下次见面我带来」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用简短话语重申重视。"}]},{"questionId":"Q31","chapterId":"C4","chapter":"一起生活","scene":"一起决定重要的事","primaryDimension":"D6","stem":"假如你们在考虑一件会改变日常安排的事，比如换到更方便见面的住处。你希望怎么推进？","conditional":false,"options":[{"optionId":"Q31_A","text":"列好几项要查的，分头找，再一起比。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"固定各自任务与汇合节点。"},{"optionId":"Q31_B","text":"先开一张共享清单，谁有空就补信息，再一起挑。","scoreMap":{"D6":2},"isInfoState":false,"reason":"任务随空档分配，决定仍由双方做。"},{"optionId":"Q31_C","text":"先一起挑最想弄清的两项，再看谁当周方便查。","scoreMap":{"D6":1},"isInfoState":false,"reason":"由近期条件决定分配。"},{"optionId":"Q31_D","text":"各查自己熟的那块，最后拿到一起比。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"先按熟悉度分好负责的领域，再共同比较。"}]},{"questionId":"Q32","chapterId":"C4","chapter":"一起生活","scene":"同住后的日常家务","primaryDimension":"D6","stem":"如果常用同一个厨房，吃完饭你更习惯怎么分着收拾？","conditional":true,"options":[{"optionId":"Q32_A","text":"看今天谁做的饭、谁刚下班，再分活。","scoreMap":{"D6":1},"isInfoState":false,"reason":"按当天负荷灵活分担。"},{"optionId":"Q32_B","text":"先分好谁管台面、谁管碗筷，忙时再提前换。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"有清楚且可提前交接的职责。"},{"optionId":"Q32_C","text":"还没有和对方共用厨房的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少可参照的共同家务经验。"},{"optionId":"Q32_D","text":"谁先有空谁开工，对方看见还有什么就接着做。","scoreMap":{"D6":2},"isInfoState":false,"reason":"无需预派，依现场进度接力。"}]},{"questionId":"Q33","chapterId":"C4","chapter":"一起生活","scene":"旅行途中重新安排","primaryDimension":"D6","stem":"你们一起出门过夜，原先查好的路线走不通了。你希望怎么配合调整？","conditional":true,"options":[{"optionId":"Q33_A","text":"谁先找到替代路线谁接着排，另一个查漏。","scoreMap":{"D6":2},"isInfoState":false,"reason":"根据谁先找到线索来调整分工。"},{"optionId":"Q33_B","text":"还没有一起过夜出行的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少过夜出行的配合经验。"},{"optionId":"Q33_C","text":"先分好谁查路线、谁联系住处，再各自去做。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"先明确各自负责的部分，再开始调整。"},{"optionId":"Q33_D","text":"各认一块先做，谁先弄完就去帮另一个。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"先确定主责，再由先完成的人补位。"}]},{"questionId":"Q34","chapterId":"C4","chapter":"一起生活","scene":"提议固定周末安排","primaryDimension":"D1","stem":"你们周末一起散过几次步，感觉不错。要不要固定下来，你会怎么做？","conditional":false,"options":[{"optionId":"Q34_A","text":"先不固定，想到就走，看看合不合拍。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"积累共同节奏证据后再固定。"},{"optionId":"Q34_B","text":"提议下周再走一次，之后再一起看看频率。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动约具体的一次，保留后续决定。"},{"optionId":"Q34_C","text":"下次自然走到那里时，再聊要不要经常来。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"等自然契机再提出增加频率。"},{"optionId":"Q34_D","text":"直接问要不要先试一个月，月底再聊。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动提议一个可撤回的重复安排。"}]},{"questionId":"Q35","chapterId":"C4","chapter":"一起生活","scene":"长期约好给彼此留时间","primaryDimension":"D5","stem":"如果你们一直固定留时间见面，什么最能让你觉得对方也想继续？","conditional":true,"options":[{"optionId":"Q35_A","text":"还没有过长期的共同安排，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少重复约定的确认经验。"},{"optionId":"Q35_B","text":"听到对方清楚说还想这样相处，也能说出原因。","scoreMap":{"D5":2},"isInfoState":false,"reason":"清楚说出意愿和原因，最有确定感。"},{"optionId":"Q35_C","text":"过去多次都实际留了时间，忙时也会照约定补上。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"依靠跨多次的实际兑现及补做。"},{"optionId":"Q35_D","text":"听对方改约时说「这周忙，下周还想见」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句明确的继续意愿就能提供确定感。"}]},{"questionId":"Q36","chapterId":"C4","chapter":"一起生活","scene":"共同开支的记录方式","primaryDimension":"D6","stem":"如果有几笔需要两人一起记的小额共同开支，你更习惯怎么管？","conditional":true,"options":[{"optionId":"Q36_A","text":"各记各付的，月底一起对一次。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"各自记录，月底集中核对。"},{"optionId":"Q36_B","text":"共用一个记录页，谁付就记，谁有空就核一次。","scoreMap":{"D6":2},"isInfoState":false,"reason":"依据实际支付和空档互补。"},{"optionId":"Q36_C","text":"固定一个人记、一个人核，长期照这个来。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"稳定职责与复核习惯。"},{"optionId":"Q36_D","text":"还没有管理共同开支的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同记账参照，无需提供金额。"}]},{"questionId":"Q37","chapterId":"C4","chapter":"一起生活","scene":"先看展还是先吃饭","primaryDimension":"D4","stem":"周末先看展还是先吃饭，你们想法不一样，两种都来得及。你想什么时候商量？","conditional":false,"options":[{"optionId":"Q37_A","text":"现在就说说各自为什么想先去那儿，一起定。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在当前可行窗口即时讨论。"},{"optionId":"Q37_B","text":"先各想想自己在意什么，晚点再一起定。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"先整理再开口确定。"},{"optionId":"Q37_C","text":"先约好晚饭后聊，现在各自想想理由。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"明确回谈时间，并留整理窗口。"},{"optionId":"Q37_D","text":"先各说一句最在意的，合得上就当下定。","scoreMap":{"D4":1},"isInfoState":false,"reason":"各说一句，能在当次定下就定。"}]},{"questionId":"Q38","chapterId":"C4","chapter":"一起生活","scene":"一起过一整个普通晚上","primaryDimension":"D3","stem":"两人都不需要出门，还各有想做的事。怎样的一个晚上更让你舒服？","conditional":false,"options":[{"optionId":"Q38_A","text":"一起吃顿便饭，吃完就各忙各的。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"只短暂共处，随后各自安排。"},{"optionId":"Q38_B","text":"先各忙各的，忙完一起看两集剧。","scoreMap":{"D3":1},"isInfoState":false,"reason":"把一段较完整的共处留到各自忙完以后。"},{"optionId":"Q38_C","text":"吃完饭接着待在一块儿，各忙各的，想聊就聊。","scoreMap":{"D3":2},"isInfoState":false,"reason":"偏好较长的共享在场。"},{"optionId":"Q38_D","text":"今晚各过各的，见面留到下次。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"接受整个晚上独立度过。"}]},{"questionId":"Q39","chapterId":"C4","chapter":"一起生活","scene":"共同添置日用品","primaryDimension":"D6","stem":"纸巾和洗衣液两个人都要用，常到用完才发现。你更愿意怎么搭手？","conditional":true,"options":[{"optionId":"Q39_A","text":"一起维护清单，谁今天顺路就把缺的带回来。","scoreMap":{"D6":1},"isInfoState":false,"reason":"按谁碰上采购机会灵活处理。"},{"optionId":"Q39_B","text":"说好谁管纸巾、谁管洗衣液，各补各负责的。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"各有固定负责类别。"},{"optionId":"Q39_C","text":"谁看见快没了就补，另一个顺手接下一件。","scoreMap":{"D6":2},"isInfoState":false,"reason":"按现场信息自然接力。"},{"optionId":"Q39_D","text":"还没有一起添置日用品的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同采购的参照经验。"}]},{"questionId":"Q40","chapterId":"C4","chapter":"一起生活","scene":"聊到明年的打算","primaryDimension":"D5","stem":"聊到明年的打算时，对方说「到时候再看」。你更需要什么来安心？","conditional":true,"options":[{"optionId":"Q40_A","text":"听到对方说清现在能想到的方向和时间点。","scoreMap":{"D5":2},"isInfoState":false,"reason":"明确的方向和时间点提供确定感。"},{"optionId":"Q40_B","text":"看对方过去答应过的事，是否大多都做到了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"用长期兑现记录判断。"},{"optionId":"Q40_C","text":"听对方说起一件明年想跟你一起做的事。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一个清楚说出口的小计划就能提供确定感。"},{"optionId":"Q40_D","text":"还没有一起聊过明年安排的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同规划未来的经验。"}]}],[{"id":"steady_doer","name":"约好就做到","altName":"行动经营型","subtitle":"行动经营型","keywords":["说到做到","各有分工","把事办妥"],"portrait":"你更愿意把答应的事做完，也喜欢和对方分着做。","scene":"对方这周连着加班，你们说好由你去取送修的台灯。你下班把灯带回家，试亮了才发消息说「台灯拿回来了，晚上就能用」。对方回了句「那我把书桌收一下」。","howYouLove":"你喜欢把在意放进两个人说好的分工里。一个人做饭，另一个人收拾，你认下的那一份，你更愿意做完。遇到你这周实在忙不过来的事，你更愿意早点说，跟对方重新分一下手上的活儿。","needResponse":"你最安心的时候，是对方也把约好的那一份做了。临时忙不过来，说一声再一起改。比如约好轮流做晚饭，那顿饭有没有人管，对你来说就很具体。","misread":"你更愿意把两个人的事一件件做完，可能很少提起自己为什么花这些时间。对方看得到你愿意把事情安排妥当，却可能以为你只是习惯这么做，没看出那也是在表达喜欢。","script":"我不太会说，但你上次提的事我想记下来，先帮你办好。","share":"说好我来做的事，我想记着。","strength":"你更愿意让答应的事落地，日常的小麻烦，你也愿意先帮着处理。","tension":"你容易把力气花在做事上，漏掉对方当下想听的那句话。","actions":["这周做完一件小事后，主动告诉对方。","问对方「最近有没有哪件事，你希望我陪你而不是替你解决？」","留一个晚上不安排任务，只和对方待着。"],"forPartner":["我喜欢两个人说好怎么分，各自有数。","我希望临时做不了时，我们能早点说。","我做完事以后，听你说句「辛苦了」会开心。"],"asSecond":"你也很接近行动经营型。两个人说好怎么配合，你更愿意把那一份做完。事情临时有变化，你也愿意一起重新安排。","stageNote":"暧昧时，你可能会记得自己说过要帮的忙。熟悉以后，做饭或跑腿之类的事会逐渐分开做。长期相处时，作息一变，可以重新商量手头的分工。","keyDimensions":{"D2":20,"D5":20,"D6":20},"keyDimensionIds":["D2","D5","D6"]},{"id":"plain_talker","name":"把心意说出口","altName":"真诚表达型","subtitle":"真诚表达型","keywords":["说具体","听到回音","把话谈开"],"portrait":"你愿意把感受说出来，也想知道对方听见了什么。","scene":"对方说「最近好像有点疏远」。你当晚把手机扣在桌上，问「你是从什么时候开始这么觉得的？」你听对方讲了那几天的事，也说了自己当时在忙什么。","howYouLove":"你喜欢把欣赏和想念说得具体。见面后愿意说刚才哪句话让你笑了，忙完也想发一句「刚才路过那家店，我想到你了」。如果你们听出了不同的意思，你也愿意趁还记得当时的语气，把那句话聊明白。","needResponse":"你希望对方也用自己的话说说感受。比如你说「刚才和你聊天很开心」，对方能告诉你哪一段自己也喜欢。意见有出入时，你同样想听对方讲讲是怎么理解的。","misread":"你在意一句话有没有被听明白，有时会接着问一句「你是这么想的吗？」对方可能把这个问题听成在找一个正确答案，于是只回一句「没事」，原本想聊的感受也就没说出来。","script":"刚才那句话我可能听岔了。你愿意再跟我说说吗？","share":"喜欢哪一点，我想说哪一点。","strength":"你愿意先开口，小结也愿意趁早聊开。","tension":"你习惯用说来解决，遇到需要时间消化的人，容易把对方的沉默读成拒绝。","actions":["下次有点不舒服时，用一句话说清是哪件事。","问对方「你希望我现在听，还是晚点再聊？」","把一句感谢说得更具体，带上那件事的细节。"],"forPartner":["我想听听你真实的感受，一两句也好。","我追问时，多半是想弄懂刚才那句话。","我能接受你还没想好，也愿意晚些聊。"],"asSecond":"你也很接近真诚表达型。你愿意把感受说具体，也想听听对方是怎么理解的。有些小误会，你愿意聊两句说开。","stageNote":"暧昧时，你可能会说刚才哪一刻最开心。熟起来后，你也愿意说出小摩擦。长期相处时，聊的多半是具体日常，也可以商量什么时候接着聊。","keyDimensions":{"D2":80,"D4":80,"D5":80},"keyDimensionIds":["D2","D4","D5"]},{"id":"quiet_sync","name":"不说话也自在的人","altName":"安静同频型","subtitle":"安静同频型","keywords":["在场","不催","并肩"],"portrait":"你喜欢常常见面，安安静静待着也很亲近。","scene":"你们可以各看各的书，一晚上只说三句话。对方起身倒水，你自然把杯子推过去；回来时，你已经把灯调暗了一点，顺手把毯子搭在对方腿上。","howYouLove":"你喜欢把两个人待在一起的时间留进日常。下楼买东西愿意问要不要一起走，周末也喜欢坐在同一张桌子边，各做各的事。就算一天只有做饭前的十来分钟，一起在窗边站会儿，你也觉得亲近。","needResponse":"你喜欢对方也会留出一点时间一起待着。可以是下班顺路一起走回家，也可以是吃完饭各看各的书。窝在同一张沙发上，想到什么聊两句，这样的晚上就很合适。","misread":"你有时坐得很近，却很少主动开新话题。对方可能以为你坐一会儿就想走，或觉得得找点话说才算陪你。其实你愿意约这段时间，也很享受两个人这样安静地待着。","script":"今晚我想跟你待一会儿，咱俩各忙各的也行。","share":"能一起待着，安静点也挺好。","strength":"你愿意不抢话、不催促，陪对方在疲惫时慢慢松下来。","tension":"你把话留在心里，容易让对方长期处在猜测里。","actions":["这周主动说一次「我今天想和你待着」。","对方问「你怎么了」时，试着说一个具体的感受。","约一次不用特意找话题的散步。"],"forPartner":["我喜欢和你待在一块儿，各忙各的也行。","我累的时候，想先一起坐会儿。","我喜欢普通的晚上也能见一面。"],"asSecond":"你也很接近安静同频型。你喜欢在普通日子里一起散步、吃顿饭，或者坐在各自的位置上，安静地待一会儿。","stageNote":"刚认识时，你可能更喜欢边走边聊。熟悉以后，一周里多几个短短的见面也很好。长期相处时，一段各忙各的时间也可以是你想留给两个人的时间。","keyDimensions":{"D1":28,"D2":28,"D3":80,"D4":28},"keyDimensionIds":["D1","D2","D3","D4"]},{"id":"side_explorer","name":"一起去走走","altName":"并肩探索型","subtitle":"并肩探索型","keywords":["一起试试","路上说","不怕改计划"],"portrait":"你喜欢提个新点子，和对方边做边调整。","scene":"周三晚上，你发来一张地图截图，标了两家小店，问「周六想先去哪家？」对方说想先找个能坐下来的地方，你就把那家有座的小店放到了前面。","howYouLove":"你喜欢把和对方相处的时间用来试点新东西。比如找一门两个人都没上过的课，或下班一起挑样没做过的菜。要是原来的安排行不通，你也愿意一起改，看看这次还能去哪里、做点什么。","needResponse":"你希望对方也说说想试什么，哪怕只是提议把远的地方换成附近。两个人各加一点自己的主意，一起把活动改成今天都想做的样子，你就觉得很好。","misread":"你看到好玩的地方就想发给对方，一兴奋可能连发几个计划。对方那周要是忙，可能会把一个随口的邀约当成待办，也没听出来你愿意一起挑个轻松的安排。","script":"周末要不要一起去逛逛那条新开的街？","share":"喜欢就一起走一段，路线可以改。","strength":"你愿意给关系添一点新去处，让两个人多出一些共同记忆。","tension":"你想尝试的东西多，连着提好几个的时候，对方可能还在考虑第一个。","actions":["下次提议时，问问对方这周想怎么过。","把一个计划留白，让对方决定其中一段。","约会结束后，说一件你路上注意到的小事。"],"forPartner":["我也想听听你这次想去哪儿。","我听到你说这周想歇歇，就可以改天。","我喜欢一起商量，临时换地方也行。"],"asSecond":"你也很接近并肩探索型：把喜欢放进下一次出发，遇到变化就先改路线。你也愿意给两个人留些没计划过的记忆。","stageNote":"刚认识时，你可能会用一次新鲜的邀约打开话题。熟悉以后，周末可以一起临时改个路线。长期相处时，连常做的小事也可以偶尔试个新做法。","keyDimensions":{"D1":80,"D3":80,"D6":80},"keyDimensionIds":["D1","D3","D6"]},{"id":"fine_carer","name":"细节保管员","altName":"细腻照应型","subtitle":"细腻照应型","keywords":["记得小事","提前一步","不声张"],"portrait":"你愿意留意对方的小事，提前半步准备。","scene":"下班路上，电话里听见对方声音有点哑。第二天见面，你从自己的包里拿出润喉糖，问要不要尝一颗。对方接过去，你才发现，自己买的正是对方上次说喜欢的味道。","howYouLove":"你喜欢从很小的地方想到对方。听见对方说午休只来得及吃一点，下回碰面你更愿意多带一份好拿的点心。一起出门前，你也会留意对方容易手冷，顺手多带一副手套，见面时问问用不用得上。","needResponse":"你想知道这个具体的小准备合不合用。一句「这个正好，下午我能带走」就够。要是对方想自己准备，或者喜欢另一种口味，也可以告诉你，你下次就知道了。","misread":"有时你把用品都提前带了，对方才刚开始想这件事。东西递过去时，对方可能以为你已经替两个人做了决定，没想到你原本只是多备了一份，想问问对方有没有需要。","script":"我多带了一份，你用得上吗？","share":"你随口说的小事，我想留意。","strength":"你愿意留意别人顺口提过的小偏好，下次见面时也想用上。","tension":"小事备得越周到，有时就越容易把自己的需要漏掉。","actions":["这周请对方帮你做一件具体的小事。","下次觉得累，直接说清这回想让对方帮哪一步。","下次想顺手多带一件东西时，先问对方用不用得上。"],"forPartner":["我想知道那件我多带的小东西好不好用。","我也会累，想有些小事两个人都能开口。","我愿意听你说哪些事想自己来。"],"asSecond":"你也很接近细腻照应型：把喜欢放在提前准备里，不声张。和你相处的人，容易发现你愿意留意这些小事。","stageNote":"刚认识时，你可能会记住对方常点的口味。熟悉以后，你也愿意多留意日常的小变化。长期相处时，也可以说说哪些小准备对你自己有用。","keyDimensions":{"D2":25,"D3":80,"D5":18},"keyDimensionIds":["D2","D3","D5"]},{"id":"free_truster","name":"各有房间的恋人","altName":"独立互信型","subtitle":"独立互信型","keywords":["各自有空间","话说明白","约好再见"],"portrait":"你要空间，也要把边界和期待说明白。","scene":"对方说今晚要加班，可能聊不了。你回「知道啦，明天路上说」，然后去看自己的书。第二天出门前，对方发来一句「我上车了」，你戴上耳机接着聊昨晚的事。","howYouLove":"你喜欢提前说清这周哪几晚想自己安排，也会和对方约一个都方便的时间见面。对方说今天想独自待着，你也愿意接着做手里的事。只要知道下次什么时候联系，你就很享受各自的空档。","needResponse":"你希望两个人能把各自需要的时间说清。想见就约个方便的时间，临时约不成就一起再定。这样你独自度过一个晚上时，知道什么时候能再聊，心里也更踏实。","misread":"你说「今晚我自己待会儿」时，可能觉得这只是一个普通的安排。对方要是没听见后面还想见面的意思，可能会把这句话听成你想把相处的时间都缩短。","script":"这周有两个晚上我想自己待着。周末咱们挑一天见？","share":"我们各自有房间，也共用一扇门。","strength":"你愿意把在一起的时间和各自想留的时间都说具体。","tension":"只说明哪天想独处时，对方可能还想知道你哪天愿意见面。","actions":["这周想见对方的时候，提一个自己方便的时间。","把一条模糊的边界改成一段说得清的时间。","对方守约时，明确说一句「这让我安心」。"],"forPartner":["我也爱听你说想我。","我有时候想自己待会儿，之后也想见你。","我希望约定有变时，我们能早点说一声。"],"asSecond":"你也很接近独立互信型。你喜欢两个人把相处和独处的时间说清，各忙各的之后，再在约好的时候碰面。","stageNote":"刚认识时，你可能更习惯照自己的安排过一周。熟悉以后，想多见一面时也可以照样提。长期相处时，忙闲有变化，见面和独处的时间还可以一起重排。","keyDimensions":{"D1":20,"D3":20,"D5":80},"keyDimensionIds":["D1","D3","D5"]},{"id":"warm_direct","name":"想见就约","altName":"坦荡直球型","subtitle":"坦荡直球型","keywords":["先发邀请","当场问","留出回答的时间"],"portrait":"你喜欢就说，不舒服也愿意当场问清楚。","scene":"第二次见面结束，你在车站说「我挺喜欢跟你待着的，下周要不要再见？」刚好车到了，对方说回去看看安排，你挥挥手，上车前说了声「行，回头聊」。","howYouLove":"你有想靠近的念头，多半会先让对方知道。路过想一起去的店，会问这周要不要来。见了几次，还想单独多待一会儿，你也会把邀请说出来。遇到一句话让你听得不舒服，你通常愿意当时就问清楚。","needResponse":"你想知道这次邀请有没有接下去的可能。对方说「这次不行」或者「我还想再熟一点」都很具体。就算需要晚些时候回答，听见对方说了自己的节奏，你也更好安排下一步。","misread":"你可能刚告别就问下周什么时候见。对你来说，那是一句随时可以商量的邀约。对方却可能以为得当场决定，连自己原本打算过两天再提的安排，也来不及说。","script":"我挺喜欢跟你待着的，下周还想一起吃饭吗？","share":"喜欢就说，答案可以慢慢来。","strength":"你愿意先发出邀请，让对方知道自己有选择。","tension":"你更想早点往前，遇到慢热的人容易把对方的谨慎读成拒绝。","actions":["发出邀请时，补一句「你方便了再回我」。","说完自己的感受后，留点时间听对方怎么说。","问对方「下次见面，你想什么时候约？」"],"forPartner":["我会先问想不想见，时间可以一起定。","我喜欢听你说这次行不行，改天也可以。","我想知道你习惯多久见一次。"],"asSecond":"你也很接近坦荡直球型。你想见会先提出来，有点误会也乐意当时问一句。你在意的是这一步怎么一起迈。","stageNote":"暧昧时，你可能先开口约下一次。熟悉以后，你也常顺口说想一起做什么。长期相处时，这份直接也可以用在老安排上，比如主动问问要不要换个时间。","keyDimensions":{"D1":80,"D2":80,"D4":80},"keyDimensionIds":["D1","D2","D4"]},{"id":"calm_planner","name":"约个时间慢慢说","altName":"约时细谈型","subtitle":"约时细谈型","keywords":["先整理","约时间","把话说完"],"portrait":"你愿意先把情绪整理好，再约一个时间把话说完。","scene":"为周末的安排争了两句之后，你先把想说的写在手机里。吃完晚饭，两个人都有空了，你问「刚才那件事，咱们现在接着聊会儿？」说完把手机翻过去，先听对方说。","howYouLove":"你愿意把相处里在意的事留到一个两个人都能说完的时间。碰到意见不一致，你通常先想想哪里卡住了，再问今晚或明天哪会儿有空。聊到共同安排时，你也常把想商量的几件事先想清楚。","needResponse":"你希望对方能和你一起约下次什么时候聊。约定的时间到了，两个人都能把想说的话说完。如果那天实在顾不上，再一起定个方便的时间，你心里也会踏实些。","misread":"你打算晚点把几件事连起来说，在当下可能只交代一句「我想先理一下」。对方要是只听到这句，可能会担心那件事就这么过去了，也不知道什么时候可以再提。","script":"我想先理一理，晚上八点有空接着聊吗？","share":"我想先理一理，晚上接着聊。","strength":"你愿意先把混乱理出头绪，再把复杂的事拆成可谈的步骤。","tension":"你想等有时间才从头说起，临时被问到时可能只回得了一两句。","actions":["下次想约着聊时，先问「今晚你什么时候方便？」","找一次有空的散步，边走边聊最近的事。","开口时先说清自己想接着聊的是哪件事。"],"forPartner":["我想先理一理，再和你慢慢说。","我希望我们能说好什么时候接着聊。","我有时候也想先抱一下，再聊那件事。"],"asSecond":"你也很接近约时细谈型：不逃避问题，但需要先把情绪整理好。和你在一起，谈话更容易被认真对待。","stageNote":"暧昧期你可能显得谨慎、慢半拍；热恋期你更想把相处安排得稳一点；长期关系里，你要小心别让「约谈」变成唯一的沟通方式。","keyDimensions":{"D4":20,"D5":80,"D6":20},"keyDimensionIds":["D4","D5","D6"]},{"id":"slow_burner","name":"熟一点再往前","altName":"慢热确认型","subtitle":"慢热确认型","keywords":["先相处几次","看约定有没有做到","熟了再往前"],"portrait":"你愿意让熟悉感慢慢长出来，再给出确定的回答。","scene":"你们见了几回，其中一次约好的散步遇上下雨。对方提前发消息改到周六，那天也照样来了。走到半路，你第一次提起「下回我们去看看你说的那家店吧」。","howYouLove":"刚有好感时，你愿意先在原来的节奏里多相处几次。聊过几回、约过几次，看到忙起来也能把说好的见面再约上，你才更想提下一步。你会慢慢从有来有回的见面里，弄清自己想把关系往哪儿放。","needResponse":"你希望对方愿意按两个人现在都舒服的节奏相处。说周末见就周末见，临时有事还能一起另约。几次约定是怎么过的，比一开始说得多笃定更能让你有底。","misread":"你愿意接着见面，却可能没说过自己有没有在考虑更进一步。对方看得见你赴了约，也可能听不出你在认真考虑什么，于是把你的犹豫听成只想维持现状。","script":"我挺喜欢跟你见面，也想再相处一阵，看看我们怎么走。","share":"我想多见几次，再决定下一步。","strength":"你愿意用几次实际相处，慢慢弄清自己想怎么往前。","tension":"你的谨慎可能错过一些本来可以开始的关系，对方也可能先失去耐心。","actions":["这周告诉对方，你愿意继续见面，也想多相处几次。","下次见面，说一件让你觉得相处舒服的小事。","找个安静的时间，想想你现在愿不愿意再往前一点。"],"forPartner":["我想多见几次，再想清下一步。","我先答应见面，是因为我确实想见你。","我想好自己的节奏以后，愿意跟你聊。"],"asSecond":"你也很接近慢热确认型。多见几次，看看临时有事时还能不能约上，你就更容易想清楚自己愿不愿意往前。","stageNote":"刚认识时，你可能习惯一次只约下一次。熟了以后，你会开始提起更远一点的计划。长期相处时，遇到需要做新决定的事，你也可能想先试一段时间。","keyDimensions":{"D1":20,"D4":20,"D5":20},"keyDimensionIds":["D1","D4","D5"]}],{"testMeta":{"testId":"041","title":"测你的恋爱人格","questionCount":40,"answerFrame":"以最近一段时间的常见表现作答，不以一次极端经历代表全部自己。","scoringDirection":"低分=左极，高分=右极；两端都是偏好差异，不对应优劣。","language":"zh-CN"},"dimensions":[{"id":"D1","name":"靠近节奏","low":"慢慢确认","high":"主动推进","questionIds":["Q03","Q05","Q08","Q10","Q23","Q29","Q34"]},{"id":"D2","name":"爱意表达","low":"行动照顾","high":"语言回应","questionIds":["Q01","Q06","Q12","Q13","Q15","Q20","Q30"]},{"id":"D3","name":"亲密空间","low":"独立留白","high":"高频陪伴","questionIds":["Q07","Q11","Q14","Q16","Q18","Q27","Q38"]},{"id":"D4","name":"冲突处理","low":"先整理","high":"及时谈开","questionIds":["Q02","Q21","Q22","Q24","Q26","Q28","Q37"]},{"id":"D5","name":"确定感来源","low":"持续兑现","high":"明确表达","questionIds":["Q04","Q09","Q19","Q25","Q35","Q40"]},{"id":"D6","name":"共同生活","low":"分工协作","high":"灵活互补","questionIds":["Q17","Q31","Q32","Q33","Q36","Q39"]}],"resultRules":{"scoreFormula":"S_d = 100 × (Σx − Σmin) / (Σmax − Σmin)","scoreNote":"只纳入所选项显式包含该维、且该题在该维可达范围大于 0 的题；信息状态答案在分子和分母都排除；某维有效作答少于 3 题时该维记 null，不填 0。","minValidAnswersPerDimension":3,"distance":{"formula":"Δ = sqrt( Σ w_d × (S_d − T_d)^2 / Σ w_d )","keyWeight":1,"nonKeyWeight":0.15,"nonKeyTarget":50,"note":"只对玩家有效的维度求和；某型可用关键维少于 2 个时，该型不参与本卷比较。"},"tieBreak":"按 typeOrder 的先后取第一位；精确同距（差 \u003c 1e-9）时仍显示第一位，并标注同距。","tieEpsilon":1e-09,"typeOrder":["steady_doer","plain_talker","quiet_sync","side_explorer","fine_carer","free_truster","warm_direct","calm_planner","slow_burner"],"mixedGap":1.8,"mixedNote":"第一位与第二位的 Δ 差小于 1.8 时，主结果仍是第一位，标注「混合：A × B」，并展示 B 的 asSecond 段。","secondaryThreshold":18,"secondaryNote":"只从主画像关键维以外的维度里，取 |S−50| 最大的一极；最大偏离不足 18 时不写副调。","contextBand":[42,58],"contextNote":"任一维度落在 42–58（含端点）时标为「看场合」，每维一句情境说明。","explorationInfoThreshold":4,"explorationInvalidDimensions":2,"explorationNote":"信息状态答案 ≥4 题，或有效作答少于 3 题的维度 ≥2 个，或没有任何可比较的主画像时，进入探索出口；探索出口不强行给称号。","missingHandling":"40 题中任一题未答或选项 ID 无效时返回 incomplete，并给出题号；修改答案时用当前完整答卷重算，不累加历史选择。","infoStateHandling":"信息状态答案算已答，但不计分、不记为负面；只影响有效题数与探索判定。","determinism":"不读取时间、随机数、设备、点击速度或姓名；相同答卷与同一版本必须得到相同结果。"},"secondaryLines":{"D1_low":{"label":"慢慢来","text":"副调：慢慢来——你更愿意让熟悉感自己长出来，不急着给关系定速。"},"D1_high":{"label":"先迈一步","text":"副调：先迈一步——你更愿意先发一条消息或提一次邀约，再看看对方想怎么接。"},"D2_low":{"label":"做出来","text":"副调：做出来——你更愿意用一件能帮上忙的小事让对方知道你在意。"},"D2_high":{"label":"说出来","text":"副调：说出来——你需要把感受讲明白，也需要听见对方讲明白。"},"D3_low":{"label":"留白","text":"副调：留白——你需要完整的独处时间，分开一会儿反而更想靠近。"},"D3_high":{"label":"多待一会","text":"副调：多待一会——你喜欢日常多留一点时间给彼此，哪怕只是一起走几步。"},"D4_low":{"label":"先整理","text":"副调：先整理——你需要先理清自己的感受，再回来把话说完。"},"D4_high":{"label":"当场谈","text":"副调：当场谈——你愿意趁还记得刚才怎么说的，把误会弄清楚。"},"D5_low":{"label":"看兑现","text":"副调：看兑现——你从一次次做到里积累安心，不太靠一句保证。"},"D5_high":{"label":"听明白","text":"副调：听明白——你需要清楚的说法和安排，猜来的确定不算数。"},"D6_low":{"label":"先分好","text":"副调：先分好——你喜欢先把责任说清，各自有数再汇合，心里更有底。"},"D6_high":{"label":"灵活接","text":"副调：灵活接——你更愿意看当下谁顺手，边做边补位，事情卡住时也想先接一下。"}},"contextLines":{"D1":"这一项你两头都有，取决于对方回应的明确程度：有回音时你愿意往前，没底时你会先等等。","D2":"这一项你两头都有，取决于这件事需不需要被说出来：日常小事你更愿意做，重要的感受你更想说清。","D3":"这一项你两头都有，取决于那天想怎么休息。比如有时想一起吃顿饭，有时想留一整个晚上给自己。","D4":"这一项你两头都有，取决于当时需要多久才能把话说清。有些小误会可以当场问，有些话想一想再说更合适。","D5":"这一项你两头都有，取决于你想确认什么。改约时，一句清楚的答复可能就够。要做长远的安排时，你也可能想看看之前的约定有没有兑现。","D6":"这一项你两头都有，取决于两个人当周的空档：都稳时你愿意分好，变数多时你更想灵活补位。"},"exploration":{"title":"还在形成中的恋爱人格","subtitle":"先看看答卷里的相处线索","why":"有些需要共同经历的题，你选了暂时说不准，答卷还少几处可参考的选择。下面先看看已经能从答卷里看到的倾向。","current":"你目前的答题线索有这些：{validTraits}。以后再答，可能会有变化。","observe":["下次想联系喜欢的人时，留意你是先发条消息，还是等下次见面再提。","下次想自己待会儿时，想想多久比较舒服，也可以和对方说一声。","下次意见不同时，留意你是想当场聊，还是想先理一理。"],"closing":"等你攒下几个能参考的相处片段，可以再答一遍。","boundary":"这不是心理评估，也不预测关系结局。"},"tiers":{"free":["name","subtitle","keywords","portrait","scene","howYouLove","needResponse","script","share"],"paid":["misread","dimensionSpectrum","strength","tension","secondary","context","actions","forPartner","stageNote","mixedSection","evidence"]},"boundaryLine":"这是一份基于自评和预设规则的趣味测评，不是心理评估，也不预测关系结局。"}];
+const embeddedData = [[{"questionId":"Q01","chapterId":"C1","chapter":"开始靠近","scene":"让喜欢被看见","primaryDimension":"D2","stem":"你想让喜欢的人知道「我在意你」，最自然的做法是？","conditional":false,"options":[{"optionId":"Q01_A","text":"记住对方提过的一件小事，顺手帮着办了。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用具体的照顾传达在意。"},{"optionId":"Q01_B","text":"把喜欢和欣赏挑明，认真说给对方听。","scoreMap":{"D2":2},"isInfoState":false,"reason":"直接用语言说出喜欢。"},{"optionId":"Q01_C","text":"空出半天，陪对方去办一直想办的事。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用整块时间表达在意。"},{"optionId":"Q01_D","text":"聊天时说说自己的近况，也接着聊对方的事。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用分享和接话维持联系。"}]},{"questionId":"Q02","chapterId":"C1","chapter":"开始靠近","scene":"小误会","primaryDimension":"D4","stem":"关系里出现小误会时，你通常希望怎么处理？","conditional":false,"options":[{"optionId":"Q02_A","text":"先自己理一理，再找时间完整谈。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"留出完整的整理时间。"},{"optionId":"Q02_B","text":"趁现在把各自的意思说一遍，看看差在哪儿。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在当次把话对清楚。"},{"optionId":"Q02_C","text":"先倒杯水缓一下，坐回来就接着聊。","scoreMap":{"D4":1},"isInfoState":false,"reason":"用一个小动作缓和气氛，仍在当次续谈。"},{"optionId":"Q02_D","text":"先约好什么时候谈，等情绪落一点再说。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"明确回谈时间，留出整理空间。"}]},{"questionId":"Q03","chapterId":"C1","chapter":"开始靠近","scene":"主动联系喜欢的人","primaryDimension":"D1","stem":"你听到一首歌，想起最近有好感的人。你更可能怎么开始这次联系？","conditional":false,"options":[{"optionId":"Q03_A","text":"把歌发过去，顺口问对方最近在听什么。","scoreMap":{"D1":1},"isInfoState":false,"reason":"给出低压力的主动开场。"},{"optionId":"Q03_B","text":"先存下来，等更熟一点再找机会分享。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"等熟悉感增加后再发起联系。"},{"optionId":"Q03_C","text":"先记下歌名，等见面时当面提起。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"不急着发起，留到见面再说。"},{"optionId":"Q03_D","text":"发歌过去，顺势问对方周末要不要一起去听现场。","scoreMap":{"D1":2},"isInfoState":false,"reason":"从联系主动走到见面邀请。"}]},{"questionId":"Q04","chapterId":"C1","chapter":"开始靠近","scene":"下次见面的确定感","primaryDimension":"D5","stem":"见过几次以后，什么最能让你觉得「对方也想继续见面」？","conditional":false,"options":[{"optionId":"Q04_A","text":"对方提过下次想做的事，后来真的排进了日程。","scoreMap":{"D5":-1},"isInfoState":false,"reason":"看一次明确的落实。"},{"optionId":"Q04_B","text":"告别时听对方说一句「下次还想见你」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句明确的继续意愿。"},{"optionId":"Q04_C","text":"听对方说还想再见，也说下次打算怎么约。","scoreMap":{"D5":2},"isInfoState":false,"reason":"听到意愿和具体打算。"},{"optionId":"Q04_D","text":"不用每次都说，但约过的几次见面都真的发生了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"从多次履约累积确定感。"}]},{"questionId":"Q05","chapterId":"C1","chapter":"开始靠近","scene":"第一次单独约见","primaryDimension":"D1","stem":"你们之前总是一群人见面，最近发现都爱逛书店。想单独相处时，你更可能怎么做？","conditional":false,"options":[{"optionId":"Q05_A","text":"再一起参加几次活动，等熟悉了再提单独见。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"在改变相处方式前多积累接触。"},{"optionId":"Q05_B","text":"问对方下次活动前，要不要先一起逛一会儿。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动创造短时单独相处。"},{"optionId":"Q05_C","text":"直接约一个两人都方便的周末，去逛书店。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动提出一次专门的约会。"},{"optionId":"Q05_D","text":"等下次活动散场顺路，问要不要多走一段。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"借自然延长的机会试一小步。"}]},{"questionId":"Q06","chapterId":"C1","chapter":"开始靠近","scene":"第一次说欣赏","primaryDimension":"D2","stem":"对方在聚会上讲了一件很用心的事，你想让对方知道你欣赏这一点。你更常怎么做？","conditional":false,"options":[{"optionId":"Q06_A","text":"告诉对方具体哪个细节打动了你，再说为什么。","scoreMap":{"D2":2},"isInfoState":false,"reason":"完整说出看见的细节与欣赏。"},{"optionId":"Q06_B","text":"把这件事用得上的资料找来，顺手发给对方。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用找资料的小帮忙表达关注。"},{"optionId":"Q06_C","text":"下次对方再做这件事时，留出时间搭把手。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"偏向投入时间和实际行动。"},{"optionId":"Q06_D","text":"散场时说一句「你讲那段的时候特别有意思」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"给出简短、对事的口头肯定。"}]},{"questionId":"Q07","chapterId":"C1","chapter":"开始靠近","scene":"周末怎么分","primaryDimension":"D3","stem":"这周末你们可以见面，也各有惦记的事。怎么安排最舒服？","conditional":false,"options":[{"optionId":"Q07_A","text":"各忙各的，抽空见面吃顿饭。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"共享一顿饭，其余留给个人安排。"},{"optionId":"Q07_B","text":"两天各留一段一起过，自己的事穿插着做。","scoreMap":{"D3":2},"isInfoState":false,"reason":"两天都有固定在一起的片段。"},{"optionId":"Q07_C","text":"一起过半天，另一天晚上再通个短电话。","scoreMap":{"D3":1},"isInfoState":false,"reason":"一次集中共享加简短跨日联系。"},{"optionId":"Q07_D","text":"这周先不见，各自把手里的事做完。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"整周各自安排，见面留到以后。"}]},{"questionId":"Q08","chapterId":"C1","chapter":"开始靠近","scene":"一起见朋友","primaryDimension":"D1","stem":"对方说下次朋友小聚想带你去。你通常会怎么接？","conditional":false,"options":[{"optionId":"Q08_A","text":"去这一次，也提议下回一起见你的朋友。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动把彼此的生活圈排上日程。"},{"optionId":"Q08_B","text":"想先多几次两个人相处，之后再约见朋友。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"在变动场景前优先加深熟悉感。"},{"optionId":"Q08_C","text":"先去这一次，回来再看想不想有下次。","scoreMap":{"D1":1},"isInfoState":false,"reason":"当下试一小步，后续留到以后。"},{"optionId":"Q08_D","text":"先问都有谁、聊什么，再决定去不去。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"先了解情况，再决定是否进入。"}]},{"questionId":"Q09","chapterId":"C1","chapter":"开始靠近","scene":"社交媒体与合照","primaryDimension":"D5","stem":"如果你们要一起发一张合照，什么更能让你心里有底？","conditional":true,"options":[{"optionId":"Q09_A","text":"听对方说为什么想发这张合照、打算给谁看。","scoreMap":{"D5":2},"isInfoState":false,"reason":"从清楚的发布意图和范围获得确定感。"},{"optionId":"Q09_B","text":"看你们以前说好怎么发，是不是都做到了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"看过往约定是否被兑现。"},{"optionId":"Q09_C","text":"还没遇到过要一起发合照的情况，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"没有可参照的共同发布经验。"},{"optionId":"Q09_D","text":"听对方说「我们两个都同意了再发」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句清楚的发照片约定就能提供底气。"}]},{"questionId":"Q10","chapterId":"C1","chapter":"开始靠近","scene":"下一次怎么约","primaryDimension":"D1","stem":"你们已经见过几次，都说还想见。下一次你会怎么安排？","conditional":false,"options":[{"optionId":"Q10_A","text":"先约回上次那家店，熟一点再换新活动。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"先延续熟悉的相处方式，后续再尝试新活动。"},{"optionId":"Q10_B","text":"提一个新活动，顺便给两个日子让对方挑。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动创造更进一步的共同体验。"},{"optionId":"Q10_C","text":"提出一个新活动，先看对方愿不愿意试。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动开新选项，暂不落到时间。"},{"optionId":"Q10_D","text":"先维持平常聊天，见面等两边都空出来。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"把推进留到双方都空下来时。"}]},{"questionId":"Q11","chapterId":"C2","chapter":"日常相处","scene":"忙碌期维系","primaryDimension":"D3","stem":"临时忙一周，见面比平时少。你会倾向怎样维系联系？","conditional":false,"options":[{"optionId":"Q11_A","text":"每天都留一小段通话或互发消息的时间。","scoreMap":{"D3":2},"isInfoState":false,"reason":"愿意高频留给彼此一段时间。"},{"optionId":"Q11_B","text":"挑两天聊近况，其余晚上各自安排。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"少量联络配较多个人安排。"},{"optionId":"Q11_C","text":"先约好忙完再见，这周各自忙手头的事。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"把共享移到忙完，保留连续留白。"},{"optionId":"Q11_D","text":"每天忙完发条语音，想到什么就说两句。","scoreMap":{"D3":1},"isInfoState":false,"reason":"每天留一点异步联络，无需一起腾出时段。"}]},{"questionId":"Q12","chapterId":"C2","chapter":"日常相处","scene":"准备普通约会","primaryDimension":"D2","stem":"出门赴约前，你想让对方知道你挺期待见面的。你更常怎么做？","conditional":false,"options":[{"optionId":"Q12_A","text":"发条消息说「想到等会儿能见你，我就开心」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用简短语言表达期待。"},{"optionId":"Q12_B","text":"把对方上回说想吃的小点心买上，见面时递过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"把记下的细节转为照顾。"},{"optionId":"Q12_C","text":"告诉对方，你为什么特别期待今天的安排。","scoreMap":{"D2":2},"isInfoState":false,"reason":"把期待与理由都明白说出。"},{"optionId":"Q12_D","text":"提前查好路线和天气，出门时把安排发给对方。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"通过准备小细节传达在意。"}]},{"questionId":"Q13","chapterId":"C2","chapter":"日常相处","scene":"对方说有点累","primaryDimension":"D2","stem":"对方说「今天有点累」，也说手头的事能自己处理。你想关心一下，会怎么做？","conditional":false,"options":[{"optionId":"Q13_A","text":"约好送份晚饭过去，到门口递给对方就走。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用实际照顾表达，同时留出空间。"},{"optionId":"Q13_B","text":"发条语音说「今天挺累吧，想聊的话我在」。","scoreMap":{"D2":2},"isInfoState":false,"reason":"说出关心，也表示自己愿意听。"},{"optionId":"Q13_C","text":"发句「辛苦了，今晚好好歇会儿」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用一句话回应对方刚说的疲惫。"},{"optionId":"Q13_D","text":"问一句缺什么，顺手带过去。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"把关心落在一件可交接的小事。"}]},{"questionId":"Q14","chapterId":"C2","chapter":"日常相处","scene":"对方需要独处","primaryDimension":"D3","stem":"对方说今晚想一个人待会儿。你更想怎么保持联系？","conditional":false,"options":[{"optionId":"Q14_A","text":"今晚就各自安排，明天有空再联系。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"整晚分开，隔天再恢复联系。"},{"optionId":"Q14_B","text":"晚点发句「你要是想聊了，我有空」。","scoreMap":{"D3":1},"isInfoState":false,"reason":"在当晚留出一个可由对方接上的联系机会。"},{"optionId":"Q14_C","text":"等对方想见你了，再一起待一会儿。","scoreMap":{"D3":2},"isInfoState":false,"reason":"在边界之后留一段陪伴。"},{"optionId":"Q14_D","text":"各过各的，睡前发一句「晚安」。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"只有极短联系，主要各自安排。"}]},{"questionId":"Q15","chapterId":"C2","chapter":"日常相处","scene":"临时不舒服时的照顾","primaryDimension":"D2","stem":"你们今晚本来约好了见面，对方说有点不舒服，想早点休息。你更自然的回应是？","conditional":false,"options":[{"optionId":"Q15_A","text":"先说「今天好好歇着，明早我再问你好点没」。","scoreMap":{"D2":2},"isInfoState":false,"reason":"直接说出关心，并约个方便的问候时间。"},{"optionId":"Q15_B","text":"问对方要不要吃点东西，方便的话就送过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"用送吃的这件事表达关心。"},{"optionId":"Q15_C","text":"睡前发条消息，问问有没有好一点。","scoreMap":{"D2":1},"isInfoState":false,"reason":"一句简短的关心，不占对方时间。"},{"optionId":"Q15_D","text":"把晚上的安排推到改天，让对方先休息。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用改约这个动作给对方留出休息时间。"}]},{"questionId":"Q16","chapterId":"C2","chapter":"日常相处","scene":"异地或连续错班","primaryDimension":"D3","stem":"几天都只能错开时间，碰不上面。你更愿意怎么安排这几天的相处？","conditional":false,"options":[{"optionId":"Q16_A","text":"有空就互留一条语音，一天里能接上好几回。","scoreMap":{"D3":2},"isInfoState":false,"reason":"增加分散在日常里的连接频率。"},{"optionId":"Q16_B","text":"先各过各的，等都空了再好好聊一次。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"接受几天低联系、集中一次共享。"},{"optionId":"Q16_C","text":"这几天挑个空档说下近况，其余等见面聊。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"留少量联系，同时保留各自生活。"},{"optionId":"Q16_D","text":"每天固定一个短时段，哪怕只说十分钟。","scoreMap":{"D3":1},"isInfoState":false,"reason":"用一个稳定的小窗口保持连接。"}]},{"questionId":"Q17","chapterId":"C2","chapter":"日常相处","scene":"普通约会当天分工","primaryDimension":"D6","stem":"你们打算吃完饭去逛展，订位和买票都还没做。你更习惯怎么配合？","conditional":false,"options":[{"optionId":"Q17_A","text":"两件都放在共同清单上，谁先腾出手谁往下做。","scoreMap":{"D6":2},"isInfoState":false,"reason":"按当下空档灵活接手。"},{"optionId":"Q17_B","text":"开头就分好谁订位、谁买票，分别做完说一声。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"先定分工，各自收完一件。"},{"optionId":"Q17_C","text":"照上次的分工各做一件，需要时提醒一声。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"沿用既定分工，靠提醒推进。"},{"optionId":"Q17_D","text":"先各接自己熟的那件，忙不过来再换手。","scoreMap":{"D6":1},"isInfoState":false,"reason":"以熟悉度起步，视当时的忙闲调整主责。"}]},{"questionId":"Q18","chapterId":"C2","chapter":"日常相处","scene":"同桌各忙各的","primaryDimension":"D3","stem":"一个空闲晚上，你们都想看点自己的东西。你最喜欢的安排是什么？","conditional":false,"options":[{"optionId":"Q18_A","text":"各找各舒服的地方，明天再交换看到的东西。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"保留整晚个人空间。"},{"optionId":"Q18_B","text":"坐在同一张桌前各看各的，中间一起休息几次。","scoreMap":{"D3":2},"isInfoState":false,"reason":"在日常碎片里多段共享。"},{"optionId":"Q18_C","text":"先各自看自己的，睡前再碰头说一两句。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"大部分留给个人，只短暂会合。"},{"optionId":"Q18_D","text":"先一起坐会儿，再各找舒服的地方接着看。","scoreMap":{"D3":1},"isInfoState":false,"reason":"保留一段共享，其后各自安排。"}]},{"questionId":"Q19","chapterId":"C2","chapter":"日常相处","scene":"纪念日的确认","primaryDimension":"D5","stem":"如果你们有一个都想记下的日子，什么更容易让你觉得这段关系被放在心上？","conditional":true,"options":[{"optionId":"Q19_A","text":"每年固定做同一件事，一次都没落下。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"靠反复履行共同约定确认投入。"},{"optionId":"Q19_B","text":"听对方说为什么记得这一天、现在怎么看你们。","scoreMap":{"D5":2},"isInfoState":false,"reason":"重视清楚表达当下的关系意义。"},{"optionId":"Q19_C","text":"还没有需要记下的纪念日，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少可参照的纪念日经验。"},{"optionId":"Q19_D","text":"听对方说一句「今年我也想跟你一起过」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句清楚的过纪念日意愿就能提供确定感。"}]},{"questionId":"Q20","chapterId":"C2","chapter":"日常相处","scene":"收到夸奖后的回应","primaryDimension":"D2","stem":"对方认真夸了你一个小习惯。你也想让对方知道你平时有留意，会怎么回应？","conditional":false,"options":[{"optionId":"Q20_A","text":"下次见面时，把对方惦记的小东西顺手带上。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用具体动作回接这份关注。"},{"optionId":"Q20_B","text":"告诉对方那句夸奖为什么让你高兴，也说你欣赏什么。","scoreMap":{"D2":2},"isInfoState":false,"reason":"清楚回传感受与具体欣赏。"},{"optionId":"Q20_C","text":"回去把对方提过、你们说好要帮的事办了。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"通过完成一件说好的事回应对方的关注。"},{"optionId":"Q20_D","text":"当下夸一句对方做过、你一直记得的小事。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用短而具体的语言互相接住。"}]},{"questionId":"Q21","chapterId":"C3","chapter":"变化与摩擦","scene":"一句话听起来太急","primaryDimension":"D4","stem":"你刚说了句「现在就走吧」，对方说听起来像在催。你更自然的第一步是什么？","conditional":false,"options":[{"optionId":"Q21_A","text":"先各自缓一会儿，等能说清原意时再回来讲。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"偏好留出完整整理窗口。"},{"optionId":"Q21_B","text":"当场问是哪儿听起来急，也说清自己想说啥。","scoreMap":{"D4":2},"isInfoState":false,"reason":"直接在当次核对两种理解。"},{"optionId":"Q21_C","text":"先把语气放缓，说句「我刚说急了」，接着聊。","scoreMap":{"D4":1},"isInfoState":false,"reason":"先缓和语气，仍在现场说下去。"},{"optionId":"Q21_D","text":"先说明自己想缓一缓，并约晚一点把这句说完。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"定回谈时间，留出较长整理空间。"}]},{"questionId":"Q22","chapterId":"C3","chapter":"变化与摩擦","scene":"聚会上插不上话","primaryDimension":"D4","stem":"聚会上，对方和刚认识的人聊了好一会儿，你一直没插上话。要是想提这件事，你会怎么做？","conditional":false,"options":[{"optionId":"Q22_A","text":"先和旁边的人聊，回去再跟对方提一句。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"把这件事留到聚会后再简短提起。"},{"optionId":"Q22_B","text":"当场找个空当，说你刚才有点插不上话。","scoreMap":{"D4":2},"isInfoState":false,"reason":"当次直接说出自己的处境。"},{"optionId":"Q22_C","text":"先不打断，回去后想清楚再约时间聊。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把辨认感受和组织语言放到开口之前。"},{"optionId":"Q22_D","text":"先加入聊天，过一会儿找个空当提一下。","scoreMap":{"D4":1},"isInfoState":false,"reason":"短暂缓冲后，仍在当次开口。"}]},{"questionId":"Q23","chapterId":"C3","chapter":"变化与摩擦","scene":"恢复见面节奏","primaryDimension":"D1","stem":"原本见面挺规律，最近因为行程少见了几次。现在都有空了，你更常怎么做？","conditional":false,"options":[{"optionId":"Q23_A","text":"直接发两个见面日期，问对方哪天方便。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动重开相处节奏。"},{"optionId":"Q23_B","text":"保持平常聊天，到聊起共同活动时再约。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"借对话里自然出现的契机安排。"},{"optionId":"Q23_C","text":"先聊聊最近的生活，等找回原来的节奏再约。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"先重新积累对节奏的把握。"},{"optionId":"Q23_D","text":"问一句「这周要不要见一面」，等对方接。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动给出一个可回应的提议。"}]},{"questionId":"Q24","chapterId":"C3","chapter":"变化与摩擦","scene":"聊天里出现不舒服的玩笑","primaryDimension":"D4","stem":"对方开了个玩笑，你听完觉得不太舒服，想把自己的感受说明白。你会选什么时候说？","conditional":false,"options":[{"optionId":"Q24_A","text":"先顺着话题聊完，晚点单独和对方讲。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"暂缓到私下，先完成整理。"},{"optionId":"Q24_B","text":"先问一句「你刚是怎么想的」，再说感受。","scoreMap":{"D4":1},"isInfoState":false,"reason":"当场核对一下语境，再说感受。"},{"optionId":"Q24_C","text":"当下就说「这句我听着有点不舒服」。","scoreMap":{"D4":2},"isInfoState":false,"reason":"趁语境仍在直接描述感受。"},{"optionId":"Q24_D","text":"先想清具体哪一句和原因，再另约时间细说。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把辨认感受放到开口之前。"}]},{"questionId":"Q25","chapterId":"C3","chapter":"变化与摩擦","scene":"改约后的再确认","primaryDimension":"D5","stem":"约好的见面要改时间。什么最能让你放心，你们还会见？","conditional":false,"options":[{"optionId":"Q25_A","text":"听对方说明还想见，也讲清这次改约怎么办。","scoreMap":{"D5":2},"isInfoState":false,"reason":"清楚的意愿和处理说明最能给确定感。"},{"optionId":"Q25_B","text":"想到前几次改约后来都见上了，心里就有底。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"用一段时间内兑现的记录判断。"},{"optionId":"Q25_C","text":"听对方说一句「下周我来定」，先有个准信。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句带主动的准信先给方向。"},{"optionId":"Q25_D","text":"看到新时间已经排进两个人的日程。","scoreMap":{"D5":-1},"isInfoState":false,"reason":"看当下安排已经转成实际行动。"}]},{"questionId":"Q26","chapterId":"C3","chapter":"变化与摩擦","scene":"争执后第二天","primaryDimension":"D4","stem":"你们为一项小安排争了几句，后来按说好的先停一下。第二天你更倾向什么时候续谈？","conditional":false,"options":[{"optionId":"Q26_A","text":"白天想想要说什么，约在晚上再聊。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"先约当天的时间，再留一段时间整理。"},{"optionId":"Q26_B","text":"第二天一有空就开口，接着聊昨晚的事。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在隔日条件具备时尽快续谈。"},{"optionId":"Q26_C","text":"先照常聊聊，午休有空再把昨晚的事提起来。","scoreMap":{"D4":1},"isInfoState":false,"reason":"短暂恢复日常后，当天尽早继续。"},{"optionId":"Q26_D","text":"先把昨晚的事想清楚，想好了再找时间聊。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"把续谈留到自己整理好以后。"}]},{"questionId":"Q27","chapterId":"C3","chapter":"变化与摩擦","scene":"取消见面后的空档","primaryDimension":"D3","stem":"原本的约会因为场馆关门取消了，但双方都有空。你最想怎么用这段时间？","conditional":false,"options":[{"optionId":"Q27_A","text":"换个地方，半天还是一起过。","scoreMap":{"D3":2},"isInfoState":false,"reason":"把原有的大块共享时间留住。"},{"optionId":"Q27_B","text":"各自把这半天拿去做本来没空做的事。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"把意外空出的整段还给个人安排。"},{"optionId":"Q27_C","text":"一起去喝点东西，剩下的时间各自安排。","scoreMap":{"D3":1},"isInfoState":false,"reason":"保留短段共享，其他各自安排。"},{"optionId":"Q27_D","text":"先各自安排，晚一点互发一条今天的近况。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"大段独立，留极短的日常联络。"}]},{"questionId":"Q28","chapterId":"C3","chapter":"变化与摩擦","scene":"消息里的语气误差","primaryDimension":"D4","stem":"你发的一条消息让对方听出了别的语气。对方也愿意聊清楚，你更习惯怎么接？","conditional":false,"options":[{"optionId":"Q28_A","text":"先补句「我那句听起来可能有点急」，再解释。","scoreMap":{"D4":1},"isInfoState":false,"reason":"先缓和一下语气，再在当次解释。"},{"optionId":"Q28_B","text":"先写好要说的一句话，晚些时候一起核对。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"暂留整理空间，再安排核对。"},{"optionId":"Q28_C","text":"等两人都有大段时间，理清前后再从头说。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"偏向完整整理后集中回谈。"},{"optionId":"Q28_D","text":"现在就问对方怎么理解那句，也说自己的原意。","scoreMap":{"D4":2},"isInfoState":false,"reason":"当下同时核对听到的和原意。"}]},{"questionId":"Q29","chapterId":"C3","chapter":"变化与摩擦","scene":"对方换了班次","primaryDimension":"D1","stem":"对方换了班，接下来周中容易见，周末反而难约。你会怎么安排？","conditional":false,"options":[{"optionId":"Q29_A","text":"说周中也可以，等对方排完班再来约。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"表达意愿，时间交给对方排。"},{"optionId":"Q29_B","text":"现在就挑个两边都空的工作日，问能不能见。","scoreMap":{"D1":2},"isInfoState":false,"reason":"把新班表直接转成一次见面。"},{"optionId":"Q29_C","text":"先发自己的空档，日期让对方挑。","scoreMap":{"D1":1},"isInfoState":false,"reason":"先给出可行时段，由对方挑。"},{"optionId":"Q29_D","text":"先照常联系，等两边适应新作息再约。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"先维持原节奏，再谈调整。"}]},{"questionId":"Q30","chapterId":"C3","chapter":"变化与摩擦","scene":"修复一件忘记的小事","primaryDimension":"D2","stem":"你忘了把对方要的书带来，对方说下次再带就好。你想补点什么？","conditional":false,"options":[{"optionId":"Q30_A","text":"说声抱歉，再聊起对方提过想看的那一段。","scoreMap":{"D2":2},"isInfoState":false,"reason":"把在意的细节说清楚。"},{"optionId":"Q30_B","text":"回去先把书放进包里，下次出门直接带上。","scoreMap":{"D2":-1},"isInfoState":false,"reason":"用一个准备动作接住先前的事。"},{"optionId":"Q30_C","text":"问对方什么时候方便，提前把书送过去。","scoreMap":{"D2":-2},"isInfoState":false,"reason":"直接补做能兑现的具体行动。"},{"optionId":"Q30_D","text":"说一句「我记着这本书，下次见面我带来」。","scoreMap":{"D2":1},"isInfoState":false,"reason":"用简短话语重申重视。"}]},{"questionId":"Q31","chapterId":"C4","chapter":"一起生活","scene":"一起决定重要的事","primaryDimension":"D6","stem":"假如你们在考虑一件会改变日常安排的事，比如换到更方便见面的住处。你希望怎么推进？","conditional":false,"options":[{"optionId":"Q31_A","text":"列好几项要查的，分头找，再一起比。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"固定各自任务与汇合节点。"},{"optionId":"Q31_B","text":"先开一张共享清单，谁有空就补信息，再一起挑。","scoreMap":{"D6":2},"isInfoState":false,"reason":"任务随空档分配，决定仍由双方做。"},{"optionId":"Q31_C","text":"先一起挑最想弄清的两项，再看谁当周方便查。","scoreMap":{"D6":1},"isInfoState":false,"reason":"由近期条件决定分配。"},{"optionId":"Q31_D","text":"各查自己熟的那块，最后拿到一起比。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"先按熟悉度分好负责的领域，再共同比较。"}]},{"questionId":"Q32","chapterId":"C4","chapter":"一起生活","scene":"同住后的日常家务","primaryDimension":"D6","stem":"如果常用同一个厨房，吃完饭你更习惯怎么分着收拾？","conditional":true,"options":[{"optionId":"Q32_A","text":"看今天谁做的饭、谁刚下班，再分活。","scoreMap":{"D6":1},"isInfoState":false,"reason":"按当天负荷灵活分担。"},{"optionId":"Q32_B","text":"先分好谁管台面、谁管碗筷，忙时再提前换。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"有清楚且可提前交接的职责。"},{"optionId":"Q32_C","text":"还没有和对方共用厨房的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少可参照的共同家务经验。"},{"optionId":"Q32_D","text":"谁先有空谁开工，对方看见还有什么就接着做。","scoreMap":{"D6":2},"isInfoState":false,"reason":"无需预派，依现场进度接力。"}]},{"questionId":"Q33","chapterId":"C4","chapter":"一起生活","scene":"旅行途中重新安排","primaryDimension":"D6","stem":"你们一起出门过夜，原先查好的路线走不通了。你希望怎么配合调整？","conditional":true,"options":[{"optionId":"Q33_A","text":"谁先找到替代路线谁接着排，另一个查漏。","scoreMap":{"D6":2},"isInfoState":false,"reason":"根据谁先找到线索来调整分工。"},{"optionId":"Q33_B","text":"还没有一起过夜出行的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少过夜出行的配合经验。"},{"optionId":"Q33_C","text":"先分好谁查路线、谁联系住处，再各自去做。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"先明确各自负责的部分，再开始调整。"},{"optionId":"Q33_D","text":"各认一块先做，谁先弄完就去帮另一个。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"先确定主责，再由先完成的人补位。"}]},{"questionId":"Q34","chapterId":"C4","chapter":"一起生活","scene":"提议固定周末安排","primaryDimension":"D1","stem":"你们周末一起散过几次步，感觉不错。要不要固定下来，你会怎么做？","conditional":false,"options":[{"optionId":"Q34_A","text":"先不固定，想到就走，看看合不合拍。","scoreMap":{"D1":-2},"isInfoState":false,"reason":"积累共同节奏证据后再固定。"},{"optionId":"Q34_B","text":"提议下周再走一次，之后再一起看看频率。","scoreMap":{"D1":1},"isInfoState":false,"reason":"主动约具体的一次，保留后续决定。"},{"optionId":"Q34_C","text":"下次自然走到那里时，再聊要不要经常来。","scoreMap":{"D1":-1},"isInfoState":false,"reason":"等自然契机再提出增加频率。"},{"optionId":"Q34_D","text":"直接问要不要先试一个月，月底再聊。","scoreMap":{"D1":2},"isInfoState":false,"reason":"主动提议一个可撤回的重复安排。"}]},{"questionId":"Q35","chapterId":"C4","chapter":"一起生活","scene":"长期约好给彼此留时间","primaryDimension":"D5","stem":"如果你们一直固定留时间见面，什么最能让你觉得对方也想继续？","conditional":true,"options":[{"optionId":"Q35_A","text":"还没有过长期的共同安排，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少重复约定的确认经验。"},{"optionId":"Q35_B","text":"听到对方清楚说还想这样相处，也能说出原因。","scoreMap":{"D5":2},"isInfoState":false,"reason":"清楚说出意愿和原因，最有确定感。"},{"optionId":"Q35_C","text":"过去多次都实际留了时间，忙时也会照约定补上。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"依靠跨多次的实际兑现及补做。"},{"optionId":"Q35_D","text":"听对方改约时说「这周忙，下周还想见」。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一句明确的继续意愿就能提供确定感。"}]},{"questionId":"Q36","chapterId":"C4","chapter":"一起生活","scene":"共同开支的记录方式","primaryDimension":"D6","stem":"如果有几笔需要两人一起记的小额共同开支，你更习惯怎么管？","conditional":true,"options":[{"optionId":"Q36_A","text":"各记各付的，月底一起对一次。","scoreMap":{"D6":-1},"isInfoState":false,"reason":"各自记录，月底集中核对。"},{"optionId":"Q36_B","text":"共用一个记录页，谁付就记，谁有空就核一次。","scoreMap":{"D6":2},"isInfoState":false,"reason":"依据实际支付和空档互补。"},{"optionId":"Q36_C","text":"固定一个人记、一个人核，长期照这个来。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"稳定职责与复核习惯。"},{"optionId":"Q36_D","text":"还没有管理共同开支的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同记账参照，无需提供金额。"}]},{"questionId":"Q37","chapterId":"C4","chapter":"一起生活","scene":"先看展还是先吃饭","primaryDimension":"D4","stem":"周末先看展还是先吃饭，你们想法不一样，两种都来得及。你想什么时候商量？","conditional":false,"options":[{"optionId":"Q37_A","text":"现在就说说各自为什么想先去那儿，一起定。","scoreMap":{"D4":2},"isInfoState":false,"reason":"在当前可行窗口即时讨论。"},{"optionId":"Q37_B","text":"先各想想自己在意什么，晚点再一起定。","scoreMap":{"D4":-2},"isInfoState":false,"reason":"先整理再开口确定。"},{"optionId":"Q37_C","text":"先约好晚饭后聊，现在各自想想理由。","scoreMap":{"D4":-1},"isInfoState":false,"reason":"明确回谈时间，并留整理窗口。"},{"optionId":"Q37_D","text":"先各说一句最在意的，合得上就当下定。","scoreMap":{"D4":1},"isInfoState":false,"reason":"各说一句，能在当次定下就定。"}]},{"questionId":"Q38","chapterId":"C4","chapter":"一起生活","scene":"一起过一整个普通晚上","primaryDimension":"D3","stem":"两人都不需要出门，还各有想做的事。怎样的一个晚上更让你舒服？","conditional":false,"options":[{"optionId":"Q38_A","text":"一起吃顿便饭，吃完就各忙各的。","scoreMap":{"D3":-1},"isInfoState":false,"reason":"只短暂共处，随后各自安排。"},{"optionId":"Q38_B","text":"先各忙各的，忙完一起看两集剧。","scoreMap":{"D3":1},"isInfoState":false,"reason":"把一段较完整的共处留到各自忙完以后。"},{"optionId":"Q38_C","text":"吃完饭接着待在一块儿，各忙各的，想聊就聊。","scoreMap":{"D3":2},"isInfoState":false,"reason":"偏好较长的共享在场。"},{"optionId":"Q38_D","text":"今晚各过各的，见面留到下次。","scoreMap":{"D3":-2},"isInfoState":false,"reason":"接受整个晚上独立度过。"}]},{"questionId":"Q39","chapterId":"C4","chapter":"一起生活","scene":"共同添置日用品","primaryDimension":"D6","stem":"纸巾和洗衣液两个人都要用，常到用完才发现。你更愿意怎么搭手？","conditional":true,"options":[{"optionId":"Q39_A","text":"一起维护清单，谁今天顺路就把缺的带回来。","scoreMap":{"D6":1},"isInfoState":false,"reason":"按谁碰上采购机会灵活处理。"},{"optionId":"Q39_B","text":"说好谁管纸巾、谁管洗衣液，各补各负责的。","scoreMap":{"D6":-2},"isInfoState":false,"reason":"各有固定负责类别。"},{"optionId":"Q39_C","text":"谁看见快没了就补，另一个顺手接下一件。","scoreMap":{"D6":2},"isInfoState":false,"reason":"按现场信息自然接力。"},{"optionId":"Q39_D","text":"还没有一起添置日用品的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同采购的参照经验。"}]},{"questionId":"Q40","chapterId":"C4","chapter":"一起生活","scene":"聊到明年的打算","primaryDimension":"D5","stem":"聊到明年的打算时，对方说「到时候再看」。你更需要什么来安心？","conditional":true,"options":[{"optionId":"Q40_A","text":"听到对方说清现在能想到的方向和时间点。","scoreMap":{"D5":2},"isInfoState":false,"reason":"明确的方向和时间点提供确定感。"},{"optionId":"Q40_B","text":"看对方过去答应过的事，是否大多都做到了。","scoreMap":{"D5":-2},"isInfoState":false,"reason":"用长期兑现记录判断。"},{"optionId":"Q40_C","text":"听对方说起一件明年想跟你一起做的事。","scoreMap":{"D5":1},"isInfoState":false,"reason":"一个清楚说出口的小计划就能提供确定感。"},{"optionId":"Q40_D","text":"还没有一起聊过明年安排的经历，暂时说不准。","scoreMap":{},"isInfoState":true,"reason":"缺少共同规划未来的经验。"}]}],[{"id":"steady_doer","name":"约好就做到","altName":"行动经营型","subtitle":"行动经营型","keywords":["说到做到","各有分工","把事办妥"],"portrait":"你更愿意把答应的事做完，也喜欢和对方分着做。","scene":"对方这周连着加班，你们说好由你去取送修的台灯。你下班把灯带回家，试亮了才发消息说「台灯拿回来了，晚上就能用」。对方回了句「那我把书桌收一下」。","howYouLove":"你喜欢把在意放进两个人说好的分工里。一个人做饭，另一个人收拾，你认下的那一份，你更愿意做完。遇到你这周实在忙不过来的事，你更愿意早点说，跟对方重新分一下手上的活儿。","needResponse":"你最安心的时候，是对方也把约好的那一份做了。临时忙不过来，说一声再一起改。比如约好轮流做晚饭，那顿饭有没有人管，对你来说就很具体。","misread":"你更愿意把两个人的事一件件做完，可能很少提起自己为什么花这些时间。对方看得到你愿意把事情安排妥当，却可能以为你只是习惯这么做，没看出那也是在表达喜欢。","script":"我不太会说，但你上次提的事我想记下来，先帮你办好。","share":"说好我来做的事，我想记着。","strength":"你更愿意让答应的事落地，日常的小麻烦，你也愿意先帮着处理。","tension":"你容易把力气花在做事上，漏掉对方当下想听的那句话。","actions":["这周做完一件小事后，主动告诉对方。","问对方「最近有没有哪件事，你希望我陪你而不是替你解决？」","留一个晚上不安排任务，只和对方待着。"],"forPartner":["我喜欢两个人说好怎么分，各自有数。","我希望临时做不了时，我们能早点说。","我做完事以后，听你说句「辛苦了」会开心。"],"asSecond":"你也很接近行动经营型。两个人说好怎么配合，你更愿意把那一份做完。事情临时有变化，你也愿意一起重新安排。","stageNote":"暧昧时，你可能会记得自己说过要帮的忙。熟悉以后，做饭或跑腿之类的事会逐渐分开做。长期相处时，作息一变，可以重新商量手头的分工。","keyDimensions":{"D2":20,"D5":20,"D6":20},"keyDimensionIds":["D2","D5","D6"]},{"id":"plain_talker","name":"把心意说出口","altName":"真诚表达型","subtitle":"真诚表达型","keywords":["说具体","听到回音","把话谈开"],"portrait":"你愿意把感受说出来，也想知道对方听见了什么。","scene":"对方说「最近好像有点疏远」。你当晚把手机扣在桌上，问「你是从什么时候开始这么觉得的？」你听对方讲了那几天的事，也说了自己当时在忙什么。","howYouLove":"你喜欢把欣赏和想念说得具体。见面后愿意说刚才哪句话让你笑了，忙完也想发一句「刚才路过那家店，我想到你了」。如果你们听出了不同的意思，你也愿意趁还记得当时的语气，把那句话聊明白。","needResponse":"你希望对方也用自己的话说说感受。比如你说「刚才和你聊天很开心」，对方能告诉你哪一段自己也喜欢。意见有出入时，你同样想听对方讲讲是怎么理解的。","misread":"你在意一句话有没有被听明白，有时会接着问一句「你是这么想的吗？」对方可能把这个问题听成在找一个正确答案，于是只回一句「没事」，原本想聊的感受也就没说出来。","script":"刚才那句话我可能听岔了。你愿意再跟我说说吗？","share":"喜欢哪一点，我想说哪一点。","strength":"你愿意先开口，小结也愿意趁早聊开。","tension":"你习惯用说来解决，遇到需要时间消化的人，容易把对方的沉默读成拒绝。","actions":["下次有点不舒服时，用一句话说清是哪件事。","问对方「你希望我现在听，还是晚点再聊？」","把一句感谢说得更具体，带上那件事的细节。"],"forPartner":["我想听听你真实的感受，一两句也好。","我追问时，多半是想弄懂刚才那句话。","我能接受你还没想好，也愿意晚些聊。"],"asSecond":"你也很接近真诚表达型。你愿意把感受说具体，也想听听对方是怎么理解的。有些小误会，你愿意聊两句说开。","stageNote":"暧昧时，你可能会说刚才哪一刻最开心。熟起来后，你也愿意说出小摩擦。长期相处时，聊的多半是具体日常，也可以商量什么时候接着聊。","keyDimensions":{"D2":80,"D4":80,"D5":80},"keyDimensionIds":["D2","D4","D5"]},{"id":"quiet_sync","name":"不说话也自在的人","altName":"安静同频型","subtitle":"安静同频型","keywords":["在场","不催","并肩"],"portrait":"你喜欢常常见面，安安静静待着也很亲近。","scene":"你们可以各看各的书，一晚上只说三句话。对方起身倒水，你自然把杯子推过去；回来时，你已经把灯调暗了一点，顺手把毯子搭在对方腿上。","howYouLove":"你喜欢把两个人待在一起的时间留进日常。下楼买东西愿意问要不要一起走，周末也喜欢坐在同一张桌子边，各做各的事。就算一天只有做饭前的十来分钟，一起在窗边站会儿，你也觉得亲近。","needResponse":"你喜欢对方也会留出一点时间一起待着。可以是下班顺路一起走回家，也可以是吃完饭各看各的书。窝在同一张沙发上，想到什么聊两句，这样的晚上就很合适。","misread":"你有时坐得很近，却很少主动开新话题。对方可能以为你坐一会儿就想走，或觉得得找点话说才算陪你。其实你愿意约这段时间，也很享受两个人这样安静地待着。","script":"今晚我想跟你待一会儿，咱俩各忙各的也行。","share":"能一起待着，安静点也挺好。","strength":"你愿意不抢话、不催促，陪对方在疲惫时慢慢松下来。","tension":"你把话留在心里，容易让对方长期处在猜测里。","actions":["这周主动说一次「我今天想和你待着」。","对方问「你怎么了」时，试着说一个具体的感受。","约一次不用特意找话题的散步。"],"forPartner":["我喜欢和你待在一块儿，各忙各的也行。","我累的时候，想先一起坐会儿。","我喜欢普通的晚上也能见一面。"],"asSecond":"你也很接近安静同频型。你喜欢在普通日子里一起散步、吃顿饭，或者坐在各自的位置上，安静地待一会儿。","stageNote":"刚认识时，你可能更喜欢边走边聊。熟悉以后，一周里多几个短短的见面也很好。长期相处时，一段各忙各的时间也可以是你想留给两个人的时间。","keyDimensions":{"D1":28,"D2":28,"D3":80,"D4":28},"keyDimensionIds":["D1","D2","D3","D4"]},{"id":"side_explorer","name":"一起去走走","altName":"并肩探索型","subtitle":"并肩探索型","keywords":["一起试试","路上说","不怕改计划"],"portrait":"你喜欢提个新点子，和对方边做边调整。","scene":"周三晚上，你发来一张地图截图，标了两家小店，问「周六想先去哪家？」对方说想先找个能坐下来的地方，你就把那家有座的小店放到了前面。","howYouLove":"你喜欢把和对方相处的时间用来试点新东西。比如找一门两个人都没上过的课，或下班一起挑样没做过的菜。要是原来的安排行不通，你也愿意一起改，看看这次还能去哪里、做点什么。","needResponse":"你希望对方也说说想试什么，哪怕只是提议把远的地方换成附近。两个人各加一点自己的主意，一起把活动改成今天都想做的样子，你就觉得很好。","misread":"你看到好玩的地方就想发给对方，一兴奋可能连发几个计划。对方那周要是忙，可能会把一个随口的邀约当成待办，也没听出来你愿意一起挑个轻松的安排。","script":"周末要不要一起去逛逛那条新开的街？","share":"喜欢就一起走一段，路线可以改。","strength":"你愿意给关系添一点新去处，让两个人多出一些共同记忆。","tension":"你想尝试的东西多，连着提好几个的时候，对方可能还在考虑第一个。","actions":["下次提议时，问问对方这周想怎么过。","把一个计划留白，让对方决定其中一段。","约会结束后，说一件你路上注意到的小事。"],"forPartner":["我也想听听你这次想去哪儿。","我听到你说这周想歇歇，就可以改天。","我喜欢一起商量，临时换地方也行。"],"asSecond":"你也很接近并肩探索型：把喜欢放进下一次出发，遇到变化就先改路线。你也愿意给两个人留些没计划过的记忆。","stageNote":"刚认识时，你可能会用一次新鲜的邀约打开话题。熟悉以后，周末可以一起临时改个路线。长期相处时，连常做的小事也可以偶尔试个新做法。","keyDimensions":{"D1":80,"D3":80,"D6":80},"keyDimensionIds":["D1","D3","D6"]},{"id":"fine_carer","name":"细节保管员","altName":"细腻照应型","subtitle":"细腻照应型","keywords":["记得小事","提前一步","不声张"],"portrait":"你愿意留意对方的小事，提前半步准备。","scene":"下班路上，电话里听见对方声音有点哑。第二天见面，你从自己的包里拿出润喉糖，问要不要尝一颗。对方接过去，你才发现，自己买的正是对方上次说喜欢的味道。","howYouLove":"你喜欢从很小的地方想到对方。听见对方说午休只来得及吃一点，下回碰面你更愿意多带一份好拿的点心。一起出门前，你也会留意对方容易手冷，顺手多带一副手套，见面时问问用不用得上。","needResponse":"你想知道这个具体的小准备合不合用。一句「这个正好，下午我能带走」就够。要是对方想自己准备，或者喜欢另一种口味，也可以告诉你，你下次就知道了。","misread":"有时你把用品都提前带了，对方才刚开始想这件事。东西递过去时，对方可能以为你已经替两个人做了决定，没想到你原本只是多备了一份，想问问对方有没有需要。","script":"我多带了一份，你用得上吗？","share":"你随口说的小事，我想留意。","strength":"你愿意留意别人顺口提过的小偏好，下次见面时也想用上。","tension":"小事备得越周到，有时就越容易把自己的需要漏掉。","actions":["这周请对方帮你做一件具体的小事。","下次觉得累，直接说清这回想让对方帮哪一步。","下次想顺手多带一件东西时，先问对方用不用得上。"],"forPartner":["我想知道那件我多带的小东西好不好用。","我也会累，想有些小事两个人都能开口。","我愿意听你说哪些事想自己来。"],"asSecond":"你也很接近细腻照应型：把喜欢放在提前准备里，不声张。和你相处的人，容易发现你愿意留意这些小事。","stageNote":"刚认识时，你可能会记住对方常点的口味。熟悉以后，你也愿意多留意日常的小变化。长期相处时，也可以说说哪些小准备对你自己有用。","keyDimensions":{"D2":25,"D3":80,"D5":18},"keyDimensionIds":["D2","D3","D5"]},{"id":"free_truster","name":"各有房间的恋人","altName":"独立互信型","subtitle":"独立互信型","keywords":["各自有空间","话说明白","约好再见"],"portrait":"你要空间，也要把边界和期待说明白。","scene":"对方说今晚要加班，可能聊不了。你回「知道啦，明天路上说」，然后去看自己的书。第二天出门前，对方发来一句「我上车了」，你戴上耳机接着聊昨晚的事。","howYouLove":"你喜欢提前说清这周哪几晚想自己安排，也会和对方约一个都方便的时间见面。对方说今天想独自待着，你也愿意接着做手里的事。只要知道下次什么时候联系，你就很享受各自的空档。","needResponse":"你希望两个人能把各自需要的时间说清。想见就约个方便的时间，临时约不成就一起再定。这样你独自度过一个晚上时，知道什么时候能再聊，心里也更踏实。","misread":"你说「今晚我自己待会儿」时，可能觉得这只是一个普通的安排。对方要是没听见后面还想见面的意思，可能会把这句话听成你想把相处的时间都缩短。","script":"这周有两个晚上我想自己待着。周末咱们挑一天见？","share":"我们各自有房间，也共用一扇门。","strength":"你愿意把在一起的时间和各自想留的时间都说具体。","tension":"只说明哪天想独处时，对方可能还想知道你哪天愿意见面。","actions":["这周想见对方的时候，提一个自己方便的时间。","把一条模糊的边界改成一段说得清的时间。","对方守约时，明确说一句「这让我安心」。"],"forPartner":["我也爱听你说想我。","我有时候想自己待会儿，之后也想见你。","我希望约定有变时，我们能早点说一声。"],"asSecond":"你也很接近独立互信型。你喜欢两个人把相处和独处的时间说清，各忙各的之后，再在约好的时候碰面。","stageNote":"刚认识时，你可能更习惯照自己的安排过一周。熟悉以后，想多见一面时也可以照样提。长期相处时，忙闲有变化，见面和独处的时间还可以一起重排。","keyDimensions":{"D1":20,"D3":20,"D5":80},"keyDimensionIds":["D1","D3","D5"]},{"id":"warm_direct","name":"想见就约","altName":"坦荡直球型","subtitle":"坦荡直球型","keywords":["先发邀请","当场问","留出回答的时间"],"portrait":"你喜欢就说，不舒服也愿意当场问清楚。","scene":"第二次见面结束，你在车站说「我挺喜欢跟你待着的，下周要不要再见？」刚好车到了，对方说回去看看安排，你挥挥手，上车前说了声「行，回头聊」。","howYouLove":"你有想靠近的念头，多半会先让对方知道。路过想一起去的店，会问这周要不要来。见了几次，还想单独多待一会儿，你也会把邀请说出来。遇到一句话让你听得不舒服，你通常愿意当时就问清楚。","needResponse":"你想知道这次邀请有没有接下去的可能。对方说「这次不行」或者「我还想再熟一点」都很具体。就算需要晚些时候回答，听见对方说了自己的节奏，你也更好安排下一步。","misread":"你可能刚告别就问下周什么时候见。对你来说，那是一句随时可以商量的邀约。对方却可能以为得当场决定，连自己原本打算过两天再提的安排，也来不及说。","script":"我挺喜欢跟你待着的，下周还想一起吃饭吗？","share":"喜欢就说，答案可以慢慢来。","strength":"你愿意先发出邀请，让对方知道自己有选择。","tension":"你更想早点往前，遇到慢热的人容易把对方的谨慎读成拒绝。","actions":["发出邀请时，补一句「你方便了再回我」。","说完自己的感受后，留点时间听对方怎么说。","问对方「下次见面，你想什么时候约？」"],"forPartner":["我会先问想不想见，时间可以一起定。","我喜欢听你说这次行不行，改天也可以。","我想知道你习惯多久见一次。"],"asSecond":"你也很接近坦荡直球型。你想见会先提出来，有点误会也乐意当时问一句。你在意的是这一步怎么一起迈。","stageNote":"暧昧时，你可能先开口约下一次。熟悉以后，你也常顺口说想一起做什么。长期相处时，这份直接也可以用在老安排上，比如主动问问要不要换个时间。","keyDimensions":{"D1":80,"D2":80,"D4":80},"keyDimensionIds":["D1","D2","D4"]},{"id":"calm_planner","name":"约个时间慢慢说","altName":"约时细谈型","subtitle":"约时细谈型","keywords":["先整理","约时间","把话说完"],"portrait":"你愿意先把情绪整理好，再约一个时间把话说完。","scene":"为周末的安排争了两句之后，你先把想说的写在手机里。吃完晚饭，两个人都有空了，你问「刚才那件事，咱们现在接着聊会儿？」说完把手机翻过去，先听对方说。","howYouLove":"你愿意把相处里在意的事留到一个两个人都能说完的时间。碰到意见不一致，你通常先想想哪里卡住了，再问今晚或明天哪会儿有空。聊到共同安排时，你也常把想商量的几件事先想清楚。","needResponse":"你希望对方能和你一起约下次什么时候聊。约定的时间到了，两个人都能把想说的话说完。如果那天实在顾不上，再一起定个方便的时间，你心里也会踏实些。","misread":"你打算晚点把几件事连起来说，在当下可能只交代一句「我想先理一下」。对方要是只听到这句，可能会担心那件事就这么过去了，也不知道什么时候可以再提。","script":"我想先理一理，晚上八点有空接着聊吗？","share":"我想先理一理，晚上接着聊。","strength":"你愿意先把混乱理出头绪，再把复杂的事拆成可谈的步骤。","tension":"你想等有时间才从头说起，临时被问到时可能只回得了一两句。","actions":["下次想约着聊时，先问「今晚你什么时候方便？」","找一次有空的散步，边走边聊最近的事。","开口时先说清自己想接着聊的是哪件事。"],"forPartner":["我想先理一理，再和你慢慢说。","我希望我们能说好什么时候接着聊。","我有时候也想先抱一下，再聊那件事。"],"asSecond":"你也很接近约时细谈型：不逃避问题，但需要先把情绪整理好。和你在一起，谈话更容易被认真对待。","stageNote":"暧昧期你可能显得谨慎、慢半拍；热恋期你更想把相处安排得稳一点；长期关系里，你要小心别让「约谈」变成唯一的沟通方式。","keyDimensions":{"D4":20,"D5":80,"D6":20},"keyDimensionIds":["D4","D5","D6"]},{"id":"slow_burner","name":"熟一点再往前","altName":"慢热确认型","subtitle":"慢热确认型","keywords":["先相处几次","看约定有没有做到","熟了再往前"],"portrait":"你愿意让熟悉感慢慢长出来，再给出确定的回答。","scene":"你们见了几回，其中一次约好的散步遇上下雨。对方提前发消息改到周六，那天也照样来了。走到半路，你第一次提起「下回我们去看看你说的那家店吧」。","howYouLove":"刚有好感时，你愿意先在原来的节奏里多相处几次。聊过几回、约过几次，看到忙起来也能把说好的见面再约上，你才更想提下一步。你会慢慢从有来有回的见面里，弄清自己想把关系往哪儿放。","needResponse":"你希望对方愿意按两个人现在都舒服的节奏相处。说周末见就周末见，临时有事还能一起另约。几次约定是怎么过的，比一开始说得多笃定更能让你有底。","misread":"你愿意接着见面，却可能没说过自己有没有在考虑更进一步。对方看得见你赴了约，也可能听不出你在认真考虑什么，于是把你的犹豫听成只想维持现状。","script":"我挺喜欢跟你见面，也想再相处一阵，看看我们怎么走。","share":"我想多见几次，再决定下一步。","strength":"你愿意用几次实际相处，慢慢弄清自己想怎么往前。","tension":"你的谨慎可能错过一些本来可以开始的关系，对方也可能先失去耐心。","actions":["这周告诉对方，你愿意继续见面，也想多相处几次。","下次见面，说一件让你觉得相处舒服的小事。","找个安静的时间，想想你现在愿不愿意再往前一点。"],"forPartner":["我想多见几次，再想清下一步。","我先答应见面，是因为我确实想见你。","我想好自己的节奏以后，愿意跟你聊。"],"asSecond":"你也很接近慢热确认型。多见几次，看看临时有事时还能不能约上，你就更容易想清楚自己愿不愿意往前。","stageNote":"刚认识时，你可能习惯一次只约下一次。熟了以后，你会开始提起更远一点的计划。长期相处时，遇到需要做新决定的事，你也可能想先试一段时间。","keyDimensions":{"D1":20,"D4":20,"D5":20},"keyDimensionIds":["D1","D4","D5"]}],{"testMeta":{"testId":"041","title":"测你的恋爱人格","questionCount":40,"answerFrame":"以最近一段时间的常见表现作答，不以一次极端经历代表全部自己。","scoringDirection":"低分=左极，高分=右极；两端都是偏好差异，不对应优劣。","language":"zh-CN"},"dimensions":[{"id":"D1","name":"靠近节奏","low":"慢慢确认","high":"主动推进","questionIds":["Q03","Q05","Q08","Q10","Q23","Q29","Q34"]},{"id":"D2","name":"爱意表达","low":"行动照顾","high":"语言回应","questionIds":["Q01","Q06","Q12","Q13","Q15","Q20","Q30"]},{"id":"D3","name":"亲密空间","low":"独立留白","high":"高频陪伴","questionIds":["Q07","Q11","Q14","Q16","Q18","Q27","Q38"]},{"id":"D4","name":"冲突处理","low":"先整理","high":"及时谈开","questionIds":["Q02","Q21","Q22","Q24","Q26","Q28","Q37"]},{"id":"D5","name":"确定感来源","low":"持续兑现","high":"明确表达","questionIds":["Q04","Q09","Q19","Q25","Q35","Q40"]},{"id":"D6","name":"共同生活","low":"分工协作","high":"灵活互补","questionIds":["Q17","Q31","Q32","Q33","Q36","Q39"]}],"resultRules":{"scoreFormula":"S_d = 100 × (Σx − Σmin) / (Σmax − Σmin)","scoreNote":"只纳入所选项显式包含该维、且该题在该维可达范围大于 0 的题；信息状态答案在分子和分母都排除；某维有效作答少于 3 题时该维记 null，不填 0。","minValidAnswersPerDimension":3,"distance":{"formula":"Δ = sqrt( Σ w_d × (S_d − T_d)^2 / Σ w_d )","keyWeight":1,"nonKeyWeight":0.15,"nonKeyTarget":50,"note":"只对玩家有效的维度求和；某型可用关键维少于 2 个时，该型不参与本卷比较。"},"tieBreak":"按 typeOrder 的先后取第一位；精确同距（差 \u003c 1e-9）时仍显示第一位，并标注同距。","tieEpsilon":1e-09,"typeOrder":["steady_doer","plain_talker","quiet_sync","side_explorer","fine_carer","free_truster","warm_direct","calm_planner","slow_burner"],"mixedGap":1.8,"mixedNote":"第一位与第二位的 Δ 差小于 1.8 时，主结果仍是第一位，标注「混合：A × B」，并展示 B 的 asSecond 段。","secondaryThreshold":18,"secondaryNote":"只从主画像关键维以外的维度里，取 |S−50| 最大的一极；最大偏离不足 18 时不写副调。","contextBand":[42,58],"contextNote":"任一维度落在 42–58（含端点）时标为「看场合」，每维一句情境说明。","explorationInfoThreshold":4,"explorationInvalidDimensions":2,"explorationNote":"信息状态答案 ≥4 题，或有效作答少于 3 题的维度 ≥2 个，或没有任何可比较的主画像时，进入探索出口；探索出口不强行给称号。","missingHandling":"40 题中任一题未答或选项 ID 无效时返回 incomplete，并给出题号；修改答案时用当前完整答卷重算，不累加历史选择。","infoStateHandling":"信息状态答案算已答，但不计分、不记为负面；只影响有效题数与探索判定。","determinism":"不读取时间、随机数、设备、点击速度或姓名；相同答卷与同一版本必须得到相同结果。"},"secondaryLines":{"D1_low":{"label":"慢慢来","text":"副调：慢慢来——你更愿意让熟悉感自己长出来，不急着给关系定速。"},"D1_high":{"label":"先迈一步","text":"副调：先迈一步——你更愿意先发一条消息或提一次邀约，再看看对方想怎么接。"},"D2_low":{"label":"做出来","text":"副调：做出来——你更愿意用一件能帮上忙的小事让对方知道你在意。"},"D2_high":{"label":"说出来","text":"副调：说出来——你需要把感受讲明白，也需要听见对方讲明白。"},"D3_low":{"label":"留白","text":"副调：留白——你需要完整的独处时间，分开一会儿反而更想靠近。"},"D3_high":{"label":"多待一会","text":"副调：多待一会——你喜欢日常多留一点时间给彼此，哪怕只是一起走几步。"},"D4_low":{"label":"先整理","text":"副调：先整理——你需要先理清自己的感受，再回来把话说完。"},"D4_high":{"label":"当场谈","text":"副调：当场谈——你愿意趁还记得刚才怎么说的，把误会弄清楚。"},"D5_low":{"label":"看兑现","text":"副调：看兑现——你从一次次做到里积累安心，不太靠一句保证。"},"D5_high":{"label":"听明白","text":"副调：听明白——你需要清楚的说法和安排，猜来的确定不算数。"},"D6_low":{"label":"先分好","text":"副调：先分好——你喜欢先把责任说清，各自有数再汇合，心里更有底。"},"D6_high":{"label":"灵活接","text":"副调：灵活接——你更愿意看当下谁顺手，边做边补位，事情卡住时也想先接一下。"}},"contextLines":{"D1":"这一项你两头都有，取决于对方回应的明确程度：有回音时你愿意往前，没底时你会先等等。","D2":"这一项你两头都有，取决于这件事需不需要被说出来：日常小事你更愿意做，重要的感受你更想说清。","D3":"这一项你两头都有，取决于那天想怎么休息。比如有时想一起吃顿饭，有时想留一整个晚上给自己。","D4":"这一项你两头都有，取决于当时需要多久才能把话说清。有些小误会可以当场问，有些话想一想再说更合适。","D5":"这一项你两头都有，取决于你想确认什么。改约时，一句清楚的答复可能就够。要做长远的安排时，你也可能想看看之前的约定有没有兑现。","D6":"这一项你两头都有，取决于两个人当周的空档：都稳时你愿意分好，变数多时你更想灵活补位。"},"exploration":{"title":"日常里的你","subtitle":"先看看答卷里的相处线索","why":"有些需要共同经历的题，你选了暂时说不准，答卷还少几处可参考的选择。下面先看看已经能从答卷里看到的倾向。","current":"你目前的答题线索有这些：{validTraits}。以后再答，可能会有变化。","observe":["下次想联系喜欢的人时，留意你是先发条消息，还是等下次见面再提。","下次想自己待会儿时，想想多久比较舒服，也可以和对方说一声。","下次意见不同时，留意你是想当场聊，还是想先理一理。"],"closing":"等你攒下几个能参考的相处片段，可以再答一遍。","boundary":"剩下的，留给你们过日子。"},"tiers":{"free":["name","subtitle","keywords","portrait","scene","howYouLove","needResponse","script","share"],"paid":["misread","dimensionSpectrum","strength","tension","secondary","context","actions","forPartner","stageNote","mixedSection","evidence"]},"boundaryLine":"剩下的，留给你们过日子。"}];
 // 041 数据入口：解析并校验题库、结果类型与计分规则三份 JSON。
 // 只做结构校验与索引，不在这里推导任何结论。
 
@@ -2806,6 +2692,7 @@ function createModel(data) {
         id: type.id,
         name: type.name,
         distance,
+        availableDistance: denominator ? Math.sqrt(numerator / denominator) : Infinity,
         distanceDisplay: distance === null ? null : round4(distance),
         keyValidCount,
         eligible,
@@ -2850,7 +2737,8 @@ function createModel(data) {
     }
     const exploration = explorationReasons.length > 0;
 
-    const primaryId = exploration ? null : first.id;
+    const primaryId = first?.id ?? distances.slice()
+      .sort((a,b) => a.availableDistance - b.availableDistance)[0].id;
     const secondId = exploration ? null : (second?.id ?? null);
     const mixed = !exploration && gap !== null && gap < mixedGap;
     const isTie = !exploration && gap !== null && gap < tieEpsilon;
@@ -3143,9 +3031,9 @@ function playReveal(options = {}) {
           </div>
         </div>
         <div class="rv__pocket">
-          <div class="rv__plate">${options.plateHTML ?? ""}<span class="rv__plateno">图版 01</span></div>
+          <div class="rv__plate">${options.plateHTML ?? ""}</div>
           <div class="rv__to"><span class="to-l">TO</span><span class="to-n">你</span></div>
-          <span class="rv__from">测个究竟</span>
+          <span class="rv__from">别处来信</span>
         </div>
         <div class="rv__flap-shadow"><i></i></div>
         <div class="rv__flap-sink">
@@ -3698,78 +3586,23 @@ const CARD_RULE = "rgba(46,38,41,.18)";
 const CARD_SERIF = "'041 Serif','Songti SC','Noto Serif CJK SC',serif";
 const CARD_SANS = "-apple-system,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif";
 
-const CARD_QUOTE_SIZE = 46;
-const CARD_QUOTE_LINE = 69;
-const CARD_PORTRAIT_SIZE = 30;
-const CARD_PORTRAIT_LINE = 45;
-const CARD_TAGS_H = 60;
-const CARD_BAND = { top: 720, bottom: 1248 };
 
-function cardEscape(value) {
-  return String(value)
-    .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-}
+const signatures = {
+  steady_doer: [3, "说到做到", "各有分工", "把事办妥"],
+  plain_talker: [4, "喜欢明说", "想听回音", "把话谈开"],
+  quiet_sync: [5, "常常见面", "安静并肩", "不急着催"],
+  side_explorer: [4, "一起尝鲜", "路上再聊", "随时改道"],
+  fine_carer: [3, "记得小事", "提前一步", "不爱声张"],
+  free_truster: [1, "各留空间", "说清边界", "约好再见"],
+  warm_direct: [4, "先发邀请", "当场问清", "等你回答"],
+  calm_planner: [2, "理好情绪", "约好时间", "把话说完"],
+  slow_burner: [2, "多见几次", "看重守约", "熟了再说"],
+};
 
-function cardTraits(outcome) {
-  if (outcome.branch !== "exploring") return outcome.primary?.keywords ?? [];
-  const traits = [];
-  for (const dimension of outcome.dimensions ?? []) {
-    const score = outcome.dimensionScores?.[dimension.id];
-    if (score === null || score === undefined) continue;
-    traits.push(score >= 50 ? dimension.high : dimension.low);
-  }
-  return traits.slice(0, 3);
-}
-
-function cardModel(outcome) {
-  const exploring = outcome.branch === "exploring";
-  const page = outcome.explorationPage;
-  if (exploring) {
-    return {
-      exploring: true,
-      id: "exploring",
-      code: "启封",
-      to: "致你",
-      title: page?.title ?? "还在形成中的恋爱人格",
-      subtitle: page?.subtitle ?? "不是没答案，是材料还不够",
-      keywords: cardTraits(outcome),
-      quote: "现在能看见的，只是线索，不是定论。",
-      portrait: "有些问题还没有发生，答案也就还没长出来。",
-      plate: illustrationLabel("exploring"),
-      colophon: "测个究竟",
-      note: "",
-    };
-  }
-  const primary = outcome.primary;
-  return {
-    exploring: false,
-    id: outcome.primaryId,
-    code: "启封",
-    to: "致你",
-    title: primary?.name ?? "你的恋爱人格",
-    subtitle: primary?.subtitle ?? "",
-    keywords: primary?.keywords ?? [],
-    quote: primary?.share ?? "",
-    portrait: primary?.portrait ?? "",
-    plate: illustrationLabel(outcome.primaryId),
-    colophon: "测个究竟",
-    note: "",
-  };
-}
-
-/* 称号换行：8 字以内一行，9–10 字折两行；个别长称号按语义断句。 */
-const CARD_TITLE_BREAKS = { "还在形成中的恋爱人格": 6 };
-function cardTitle(title) {
-  const chars = [...title];
-  const cut = CARD_TITLE_BREAKS[title] ?? Math.ceil(chars.length / 2);
-  const lines = chars.length <= 8
-    ? [title]
-    : [chars.slice(0, cut).join(""), chars.slice(cut).join("")];
-  const longest = Math.max(...lines.map(line => [...line].length));
-  const size = Math.min(lines.length === 1 ? 124 : 88,
-    Math.floor((CARD_W_INNER / longest) * 0.97));
-  return { lines, size };
+function cardModel({primary}) {
+  const [stars, ...keywords] = signatures[primary.id];
+  return {id: primary.id, title: primary.name, subtitle: primary.subtitle,
+    code: "启封", to: "致你", quote: primary.share, stars, keywords};
 }
 
 function cardGeometry() {
@@ -3779,89 +3612,9 @@ function cardGeometry() {
     title: { x: CARD_X, y: 0, w: CARD_W_INNER },
     foot: { rule: 1290, x: CARD_X, y: 1300, w: CARD_W_INNER },
     seal: { x: 898, y: 1282, size: 88 },
-    halfSeal: { x: 746, y: 0, w: 64, h: 128 },
+    halfSeal: { x: 746, y: 0, w: 50, h: 100 },
   };
 }
-
-/* 长句在逗号处断成两行，避免「」被挤到单独一行。 */
-const CARD_QUOTE_BREAKS = {
-  "现在能看见的，只是线索，不是定论。": ["现在能看见的，", "只是线索，不是定论。"],
-};
-function cardQuoteLines(quote) {
-  return CARD_QUOTE_BREAKS[quote] ?? [quote];
-}
-
-function estimateLines(text, size, width = CARD_W_INNER) {
-  const perLine = Math.max(1, Math.floor(width / (size * 1.02)));
-  return Math.max(1, Math.ceil([...String(text)].length / perLine));
-}
-
-function cardLayout(model) {
-  const geo = cardGeometry();
-  const title = cardTitle(model.title);
-  const quoteLines = cardQuoteLines(model.quote);
-  /* 两行称号 + 两行短句时，改回单行称号，避免画像被挤到短句上。 */
-  if (title.lines.length > 1 && quoteLines.length > 1) {
-    title.lines = [model.title];
-    title.size = Math.min(88, Math.floor((CARD_W_INNER / [...model.title].length) * 0.97));
-  }
-  const lineHeight = title.size * 1.16;
-  let titleHeight = title.lines.length * lineHeight;
-  const quoteHeight = quoteLines.length * CARD_QUOTE_LINE;
-  const portraitHeight = estimateLines(model.portrait, CARD_PORTRAIT_SIZE) * CARD_PORTRAIT_LINE;
-  const gaps = 22 + 40 + 14 + CARD_TAGS_H + 44 + 30;
-  const bandHeight = CARD_BAND.bottom - CARD_BAND.top;
-  while (titleHeight + gaps + quoteHeight + portraitHeight > bandHeight
-    && title.size > 70) {
-    title.size -= 2;
-    titleHeight = title.lines.length * title.size * 1.16;
-  }
-  const blockHeight = titleHeight + gaps + quoteHeight + portraitHeight;
-  const top = CARD_BAND.top + Math.max(0, (bandHeight - blockHeight) / 2);
-  const subtitleTop = top + titleHeight + 22;
-  const tagsTop = subtitleTop + 40 + 14;
-  const quoteTop = tagsTop + CARD_TAGS_H + 44;
-  const portraitTop = quoteTop + quoteHeight + 30;
-  return {
-    geo, title, lineHeight, titleHeight, titleTop: top, blockHeight,
-    subtitleTop, tagsTop, quoteTop, quoteLines, quoteHeight,
-    portraitTop, portraitHeight,
-  };
-}
-
-function shareCard(model) {
-  const layout = cardLayout(model);
-  const { geo, title } = layout;
-  const tags = model.keywords.map(word =>
-    `<li><span>${cardEscape(word)}</span></li>`).join("");
-  const titleLines = title.lines.map(line =>
-    `<span>${cardEscape(line)}</span>`).join("");
-  const plate = illustrationMarkup(model.id, model.plate, "cg-card__svg");
-  const quote = layout.quoteLines.map((line, index) =>
-    `<span>${index === 0 ? "「" : ""}${cardEscape(line)}`
-    + `${index === layout.quoteLines.length - 1 ? "」" : ""}</span>`).join("");
-  return `<div class="cg-card-stage">
-  <article class="cg-card" aria-label="${cardEscape(`分享卡：${model.title}`)}">
-    <span class="cg-card__lines" aria-hidden="true"></span>
-    <span class="cg-card__rule" aria-hidden="true"></span>
-    <span class="cg-card__corners" aria-hidden="true"></span>
-    <span class="cg-card__seal" aria-hidden="true">${halfSealMarkup("cg-card__sealsvg")}</span>
-    <p class="cg-card__head"><span>${cardEscape(model.code)}</span><span>${cardEscape(model.to)}</span></p>
-    <figure class="cg-card__plate">${plate}<figcaption>图版 01</figcaption></figure>
-    <p class="cg-card__name" style="--title-size:${title.size};--title-top:${layout.titleTop}">${titleLines}</p>
-    <p class="cg-card__sub" style="--sub-top:${layout.subtitleTop}"><span>${cardEscape(model.subtitle)}</span><i aria-hidden="true"></i></p>
-    <ul class="cg-card__tags" style="--tags-top:${layout.tagsTop}">${tags}</ul>
-    <p class="cg-card__quote" style="--quote-top:${layout.quoteTop}">${quote}</p>
-    <p class="cg-card__portrait" style="--portrait-top:${layout.portraitTop}">${cardEscape(model.portrait)}</p>
-    <footer class="cg-card__foot">
-      <span class="cg-card__mark"><b>${cardEscape(model.colophon)}</b><span>测你的恋爱人格</span><em>${cardEscape(model.note)}</em></span>
-      <span class="cg-card__stamp" aria-hidden="true">缄</span>
-    </footer>
-  </article>
-</div>`;
-}
-
-/* ---------- canvas ---------- */
 
 function loadCanvasImage(src) {
   return new Promise((resolve, reject) => {
@@ -3953,22 +3706,6 @@ function drawHalfSeal(ctx, x, y, w, h) {
   ctx.restore();
 }
 
-function wrapText(ctx, text, maxWidth) {
-  const lines = [];
-  let line = "";
-  for (const char of [...text]) {
-    const next = line + char;
-    if (line && ctx.measureText(next).width > maxWidth) {
-      lines.push(line);
-      line = char;
-    } else {
-      line = next;
-    }
-  }
-  if (line) lines.push(line);
-  return lines;
-}
-
 async function exportShareCard(model) {
   await document.fonts.ready;
   await Promise.all([
@@ -3981,7 +3718,6 @@ async function exportShareCard(model) {
   canvas.height = CARD_H;
   const ctx = canvas.getContext("2d");
   const geo = cardGeometry();
-  const layout = cardLayout(model);
 
   /* 纸 */
   const paper = ctx.createLinearGradient(0, 0, 0, CARD_H);
@@ -4073,88 +3809,55 @@ async function exportShareCard(model) {
   } catch {
     /* 插画载入失败时保留空图版。 */
   }
-  ctx.fillStyle = "rgba(90,78,80,.88)";
-  ctx.font = `500 24px ${CARD_SANS}`;
-  ctx.letterSpacing = "4px";
-  ctx.textAlign = "right";
-  ctx.fillText("图版 01", x + w - 2, y + h + 34);
-  ctx.letterSpacing = "0px";
 
-  /* 称号：DOM 的 line-height 是 1.16，文字顶边 = 行框顶 + 8% 字号 */
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
   ctx.fillStyle = CARD_INK;
-  ctx.font = `900 ${layout.title.size}px ${CARD_SERIF}`;
-  ctx.letterSpacing = "1px";
-  ctx.textAlign = "left";
-  ctx.textBaseline = "top";
-  layout.title.lines.forEach((line, index) => {
-    ctx.fillText(line, geo.title.x,
-      layout.titleTop + layout.title.size * 0.08 + index * layout.lineHeight);
-  });
-  ctx.letterSpacing = "0px";
-
-  /* 副名 + 细线 */
+  ctx.font = `900 108px ${CARD_SERIF}`;
+  ctx.fillText(model.title, 540, 774, 880);
   ctx.fillStyle = CARD_SEAL;
-  ctx.font = `700 34px ${CARD_SANS}`;
-  ctx.letterSpacing = "8px";
-  ctx.fillText(model.subtitle, geo.title.x, layout.subtitleTop + 3);
-  const subWidth = ctx.measureText(model.subtitle).width;
+  ctx.font = `700 36px ${CARD_SERIF}`;
+  ctx.letterSpacing = "6px";
+  ctx.fillText(model.subtitle, 540, 875);
   ctx.letterSpacing = "0px";
-  ctx.strokeStyle = "rgba(158,59,59,.32)";
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.moveTo(geo.title.x + subWidth + 20, layout.subtitleTop + 20.5);
-  ctx.lineTo(geo.title.x + CARD_W_INNER, layout.subtitleTop + 20.5);
-  ctx.stroke();
+  ctx.fillRect(125, 875, 263, 1);
+  ctx.fillRect(692, 875, 263, 1);
 
-  /* 关键词：细线分隔 */
-  ctx.strokeStyle = CARD_RULE;
-  ctx.beginPath();
-  ctx.moveTo(geo.title.x, layout.tagsTop + 0.5);
-  ctx.lineTo(geo.title.x + CARD_W_INNER, layout.tagsTop + 0.5);
-  ctx.moveTo(geo.title.x, layout.tagsTop + CARD_TAGS_H - 0.5);
-  ctx.lineTo(geo.title.x + CARD_W_INNER, layout.tagsTop + CARD_TAGS_H - 0.5);
-  ctx.stroke();
-  ctx.fillStyle = CARD_SOFT;
-  ctx.font = `500 30px ${CARD_SANS}`;
-  ctx.letterSpacing = "2px";
-  let tagX = geo.title.x;
-  model.keywords.forEach((word, index) => {
-    if (index > 0) {
-      ctx.strokeStyle = CARD_RULE;
-      ctx.beginPath();
-      ctx.moveTo(tagX + 22, layout.tagsTop + 16);
-      ctx.lineTo(tagX + 22, layout.tagsTop + CARD_TAGS_H - 16);
-      ctx.stroke();
-      tagX += 44;
-    }
-    ctx.fillText(word, tagX, layout.tagsTop + (CARD_TAGS_H - 30) / 2);
-    tagX += ctx.measureText(word).width + 14;
+  model.keywords.forEach((word, i) => {
+    ctx.save();
+    ctx.translate(540 + (i - 1) * 280, 981);
+    ctx.rotate(i === 1 ? .02 : -.03);
+    ctx.fillStyle = "#f3e3d4";
+    ctx.fillRect(-122,-42,244,84);
+    ctx.strokeStyle = CARD_SEAL;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(-122,-42,244,84);
+    ctx.setLineDash([2,5]);
+    ctx.strokeRect(-114,-34,228,68);
+    ctx.fillStyle = CARD_SEAL;
+    ctx.font = `700 41px ${CARD_SERIF}`;
+    ctx.fillText(word,0,0,202);
+    ctx.restore();
   });
-  ctx.letterSpacing = "0px";
-
-  /* 分享短句 */
   ctx.fillStyle = CARD_INK;
-  ctx.font = `700 ${CARD_QUOTE_SIZE}px ${CARD_SERIF}`;
-  ctx.letterSpacing = "1px";
-  layout.quoteLines.forEach((line, index) => {
-    const text = `${index === 0 ? "「" : ""}${line}`
-      + `${index === layout.quoteLines.length - 1 ? "」" : ""}`;
-    ctx.fillText(text, geo.title.x,
-      layout.quoteTop + (CARD_QUOTE_LINE - CARD_QUOTE_SIZE) / 2 + index * CARD_QUOTE_LINE);
-  });
-  ctx.letterSpacing = "0px";
-
-  /* 画像 */
+  ctx.font = `700 47px ${CARD_SERIF}`;
+  ctx.fillText(`「${model.quote}」`,540,1102,884);
+  ctx.textAlign = "left";
+  ctx.font = `700 37px ${CARD_SERIF}`;
+  ctx.fillText("黏人指数",320,1200);
+  const star = new Path2D("M0 -23 L6 -7 23 -6 10 5 14 22 0 13 -14 22 -10 5 -23 -6 -6 -7Z");
+  for (let i=0; i<5; i++) {
+    ctx.save();
+    ctx.translate(523 + i*54,1198);
+    ctx.fillStyle = i < model.stars ? CARD_SEAL : "#d2bfb0";
+    ctx.fill(star);
+    ctx.restore();
+  }
   ctx.fillStyle = CARD_SOFT;
-  ctx.font = `400 ${CARD_PORTRAIT_SIZE}px ${CARD_SANS}`;
-  ctx.letterSpacing = "1px";
-  const portraitLines = wrapText(ctx, model.portrait, CARD_W_INNER);
-  portraitLines.forEach((line, index) => {
-    ctx.fillText(line, geo.title.x,
-      layout.portraitTop + (CARD_PORTRAIT_LINE - CARD_PORTRAIT_SIZE) / 2
-      + index * CARD_PORTRAIT_LINE);
-  });
-  ctx.letterSpacing = "0px";
+  ctx.font = `400 26px ${CARD_SANS}`;
+  ctx.textAlign = "center";
+  ctx.fillText("编辑部主观指数",540,1256);
+  ctx.textAlign = "left";
 
   /* 刊记与小印 */
   ctx.strokeStyle = CARD_RULE;
@@ -4166,7 +3869,7 @@ async function exportShareCard(model) {
   ctx.fillStyle = CARD_INK;
   ctx.font = `700 26px ${CARD_SANS}`;
   ctx.letterSpacing = "4px";
-  ctx.fillText("测个究竟", geo.foot.x, geo.foot.y + 22);
+  ctx.fillText("别处来信", geo.foot.x, geo.foot.y + 22);
   ctx.letterSpacing = "1px";
   ctx.fillStyle = CARD_SOFT;
   ctx.font = `500 24px ${CARD_SANS}`;
@@ -4220,7 +3923,7 @@ function marginRule() {
 /* ---------- 分享文案 ---------- */
 function shareMessage(model) {
   return `我的恋爱人格是「${model.title}」（${model.subtitle}）：${model.quote} `
-    + "——测个究竟《测你的恋爱人格》。";
+    + "——别处来信《测你的恋爱人格》。";
 }
 
 function readActionState() {
@@ -4273,7 +3976,18 @@ function cardPreview(model) {
   thumb.id = "card-preview-open";
   thumb.setAttribute("aria-label", `查看分享卡大图：${model.title}`);
   const art = reportNode("span", "card-thumb__art");
-  art.innerHTML = shareCard(model);
+  const img = reportNode("img");
+  img.alt = model.title;
+  art.append(img);
+  thumb.disabled = true;
+  model.png = exportShareCard(model);
+  model.png.then(blob => {
+    if (!art.isConnected) return;
+    if (lastCardUrl) URL.revokeObjectURL(lastCardUrl);
+    lastCardUrl = URL.createObjectURL(blob);
+    img.src = lastCardUrl;
+    thumb.disabled = false;
+  }).catch(() => { wrap.hidden = true; model.png = null; });
   art.setAttribute("aria-hidden", "true");
   thumb.append(art, reportNode("span", "card-thumb__hint", "预览 · 点开看大图"));
   thumb.addEventListener("click", () => openCardPreview(model));
@@ -4350,8 +4064,7 @@ function openCardPreview(model) {
     reportById("card-close")?.focus({ preventScroll: true });
     return;
   }
-  body.innerHTML = shareCard(model);
-  body.querySelector(".cg-card")?.setAttribute("aria-hidden", "true");
+  body.replaceChildren(reportById("card-preview-open").querySelector("img").cloneNode());
   if (!dialog.open) dialog.showModal();
   dialog.dataset.opener = "card-preview-open";
   reportById("card-close")?.focus({ preventScroll: true });
@@ -4396,8 +4109,6 @@ function closeCardPreview() {
 function shareBlock(model) {
   const block = reportNode("div", "share-block");
   block.id = "share";
-  const label = reportNode("p", "share-block__label", "分享短句");
-  const text = reportNode("p", "share-block__text", `「${model.quote}」`);
   const actions = reportNode("div", "share-block__actions");
   const save = reportNode("button", "cg-cta", "保存结果图片");
   save.type = "button";
@@ -4414,7 +4125,7 @@ function shareBlock(model) {
   original.rel = "noopener";
   original.hidden = true;
   actions.append(save, copy);
-  block.append(label, text, cardPreview(model), actions, status, original);
+  block.append(cardPreview(model), actions, status, original);
 
   const setStatus = message => { status.textContent = message; };
 
@@ -4423,10 +4134,14 @@ function shareBlock(model) {
     save.disabled = true;
     setStatus("正在本地绘制分享卡…");
     try {
-      const blob = await exportShareCard(model);
-      if (lastCardUrl) URL.revokeObjectURL(lastCardUrl);
-      lastCardUrl = URL.createObjectURL(blob);
-      const name = `测个究竟-${model.exploring ? "探索中" : model.title}.png`;
+      if (!model.png) {
+        const blob = await exportShareCard(model);
+        if (lastCardUrl) URL.revokeObjectURL(lastCardUrl);
+        lastCardUrl = URL.createObjectURL(blob);
+      } else {
+        await model.png;
+      }
+      const name = `别处来信-${model.title}.png`;
       original.href = lastCardUrl;
       original.download = name;
       original.hidden = false;
@@ -4542,52 +4257,27 @@ const typeTalk = {
 };
 function identitySection(outcome) {
   const primary = outcome.primary;
-  if (!primary) return letterSection("四", "你的恋爱称号", "称号还在显形，先看看日常里的你。转发金句：喜欢的方式，写在日常里。聊聊：你表达喜欢靠说，还是靠做？");
   const talk = typeTalk[primary.id] || ["你表达喜欢靠说，还是靠做？", "", "", "", ""];
   const second = outcome.second?.name ? `第二像「${outcome.second.name}」，你也有那一面。` : "";
-  // 主证据在计分层按「主型关键维 + 方向与目标一致」选出（primaryEvidence）；
-  // 无方向一致候选时不引用方向不一致/非关键维选项，先说明一句。
   const evidence = outcome.primaryEvidence
-    ? `你的证据：你选过「${outcome.primaryEvidence.optionText}」`
-    : "你的证据：这次几道关键题的答案方向不一致，先看看下面六维光谱里你真实选过的那几句。";
+    ? `还记得你写下的这句吗？「${outcome.primaryEvidence.optionText}」` : "";
   return letterSection("四", "你的恋爱称号",
     `你的称号：「${primary.name}」（${primary.subtitle}）。${primary.portrait}` +
     (talk[4] ? `还有一面：${talk[4]}` : "") +
     (talk[3] ? `旁人看来：${talk[3]}` : "") +
     evidence +
-    `转发金句：${primary.share}` +
-    `聊聊：${talk[0]}` +
-    (talk[1] ? `最合拍：「${talk[1]}」，一个表达一个回应，步调刚好。` : "") +
-    (talk[2] ? `最不对付：「${talk[2]}」，不是不好，是你们靠近人的步调完全不同。` : "") + second);
+    `聊聊：${talk[0]}` + second);
 }
 
-function buildFreeLayer(outcome, model) {
-  const exploring = outcome.branch === "exploring";
-  const page = outcome.explorationPage;
+function buildFreeLayer(outcome) {
   const sheet = reportNode("article", "sheet letter letter--page");
   sheet.setAttribute("aria-labelledby", "free-title");
   const head = reportNode("header", "runhead");
-  const title = reportNode("b", undefined, exploring ? "回信 · 还没写完的那页" : "回信 · 日常里的你");
+  const title = reportNode("b", undefined, "回信 · 日常里的你");
   title.id = "free-title";
-  head.append(title, reportNode("span", undefined, exploring ? "探索页" : "第 02 页"));
+  head.append(title, reportNode("span", undefined, "第 02 页"));
   sheet.append(marginRule(), head);
 
-  if (exploring) {
-    const current = page?.current ?? "";
-    const currentSection = letterSection("二", "现在能看见的倾向", current);
-    currentSection.id = "explore-current";
-    sheet.append(
-      letterSection("一", "为什么先不给称号", page?.why ?? ""),
-      currentSection,
-    );
-    const observe = reportNode("section", "letter-sec");
-    const heading = reportNode("h3");
-    heading.append(reportNode("span", "sec-no", "三"), document.createTextNode("接下来可以留意"));
-    const list = reportNode("ol", "observe");
-    for (const line of page?.observe ?? []) list.append(reportNode("li", undefined, line));
-    observe.append(heading, list);
-    sheet.append(observe, letterSection("四", "写给以后的你", page?.closing ?? ""));
-  } else {
     const primary = outcome.primary;
     sheet.append(
       letterSection("一", "日常里的一格", primary?.scene ?? "", "letter-sec--scene"),
@@ -4595,9 +4285,6 @@ function buildFreeLayer(outcome, model) {
       letterSection("三", "最需要的回应", primary?.needResponse ?? ""),
       identitySection(outcome),
     );
-  }
-
-  sheet.append(shareBlock(model));
   const end = reportNode("div", "letter-end");
   const sig = reportNode("span", "sig");
   sig.append(reportNode("b", undefined, "写到这里。"),
@@ -4623,13 +4310,9 @@ function clause(number, title, ...children) {
   return section;
 }
 
-function clauseOne(outcome, compact = false) {
+function clauseOne(outcome) {
   const primary = outcome.primary;
   const parts = [reportNode("p", undefined, primary?.misread ?? "")];
-  if (!compact) {
-    parts.push(reportNode("p", "clause__note",
-      "这条写的是可能被误读的地方，不是对你的判定；换个说法，误会就有机会松开。"));
-  }
   return clause("01", "容易产生的误解", ...parts);
 }
 
@@ -4801,22 +4484,13 @@ function tocList() {
     link.href = `#clause-${number}`;
     link.dataset.clause = number;
     link.append(reportNode("b", undefined, number), reportNode("span", undefined, title));
-    link.addEventListener("click", event => {
-      if (document.getElementById(`clause-${number}`)) return;
-      event.preventDefault();
-      const row = reportById("expand-row");
-      row?.scrollIntoView({ block: "center" });
-      reportById("expand-button")?.focus({ preventScroll: true });
-      const status = reportById("expand-status");
-      if (status) status.textContent = `第 ${number} 条在完整报告里，先展开完整报告。`;
-    });
     item.append(link);
     list.append(item);
   }
   return list;
 }
 
-function buildPaidReport(outcome, initiallyExpanded) {
+function buildPaidReport(outcome) {
   const sheet = reportNode("article", "sheet doc-sheet");
   sheet.id = "paid-report";
   sheet.setAttribute("aria-labelledby", "paid-title");
@@ -4832,111 +4506,41 @@ function buildPaidReport(outcome, initiallyExpanded) {
   sheet.append(kicker, title,
     reportNode("p", "doc-lead", "七条正文，按顺序读也可以，只挑现在用得上的也可以。六维只记录这次作答的位置，不是能力高低。"));
 
-  const switchWrap = reportNode("div", "preview-switch");
-  const label = reportNode("label", "preview-switch__label");
-  const toggle = document.createElement("input");
-  toggle.type = "checkbox";
-  toggle.id = "expand-toggle";
-  toggle.checked = initiallyExpanded;
-  const box = reportNode("span", "preview-switch__box");
-  box.setAttribute("aria-hidden", "true");
-  label.append(toggle, box, document.createTextNode("展开完整报告"));
-  switchWrap.append(label,
-    reportNode("p", "preview-switch__note", "打开就能看到 01–07 全文。"));
-  const status = reportNode("p", "expand-note");
-  status.id = "expand-status";
-  status.setAttribute("role", "status");
-  sheet.append(switchWrap, status, tocList());
-
+  sheet.append(tocList());
   const body = reportNode("div", "doc-body");
   body.id = "report-body";
 
-  let expanded = initiallyExpanded;
-
-  function paint(focusHeading) {
-    body.replaceChildren();
-    if (expanded) {
-      body.append(
-        clauseOne(outcome), clauseTwo(outcome), clauseThree(outcome), clauseFour(outcome),
-        clauseFive(outcome), clauseSix(outcome), clauseSeven(outcome),
-      );
-      const end = reportNode("div", "doc-end");
-      const sig = reportNode("span", "sig");
-      sig.append(reportNode("b", undefined, "说明书到此。"),
-        document.createTextNode("剩下的，按你们自己的用法来。"));
-      const seal = reportNode("span", "seal-mini", "缄");
-      seal.setAttribute("aria-hidden", "true");
-      end.append(sig, seal);
-      body.append(end);
-      if (focusHeading) body.querySelector(".clause__title")?.focus({ preventScroll: true });
-      return;
-    }
-    const preview = reportNode("div", "locked-preview");
-    preview.append(clauseOne(outcome, true));
-    const row = reportNode("div", "expand-row");
-    row.id = "expand-row";
-    const button = reportNode("button", "cg-cta", "展开完整报告");
-    button.type = "button";
-    button.id = "expand-button";
-    button.addEventListener("click", () => {
-      toggle.checked = true;
-      expanded = true;
-      paint(true);
-      status.textContent = "已展开 01–07 全文。";
-    });
-    row.append(button);
-
-    body.append(preview, row);
-  }
-
-  toggle.addEventListener("change", () => {
-    expanded = toggle.checked;
-    paint(false);
-    status.textContent = expanded
-      ? "已展开 01–07 全文。"
-      : "已收回完整报告。";
-  });
-
+  body.append(
+    clauseOne(outcome), clauseTwo(outcome), clauseThree(outcome), clauseFour(outcome),
+    clauseFive(outcome), clauseSix(outcome), clauseSeven(outcome),
+  );
+  const end = reportNode("div", "doc-end");
+  const sig = reportNode("span", "sig");
+  sig.append(reportNode("b", undefined, "说明书到此。"),
+    document.createTextNode("剩下的，按你们自己的用法来。"));
+  const seal = reportNode("span", "seal-mini", "缄");
+  seal.setAttribute("aria-hidden", "true");
+  end.append(sig, seal);
+  body.append(end);
   sheet.append(body);
-  paint(false);
   return sheet;
 }
 
 /* ---------- 页面装配 ---------- */
 function renderResultPage(outcome, options = {}) {
-  const exploring = outcome.branch === "exploring";
-  const page = outcome.explorationPage;
-  const primary = outcome.primary;
   const model = cardModel(outcome);
   const titleEl = reportById("result-title");
   const subEl = reportById("result-sub");
-  const secondEl = reportById("result-second");
   const tagsEl = reportById("result-tags");
   const artEl = reportById("result-art");
-  const portraitEl = reportById("result-portrait");
   const quoteEl = reportById("result-quote");
   const sealEl = reportById("result-seal");
 
-  const title = exploring
-    ? page?.title ?? "还在形成中的恋爱人格"
-    : primary?.name ?? "你的恋爱人格";
-  titleEl.textContent = title;
+  titleEl.textContent = model.title;
   titleEl.classList.add("cg-foil-ink");
   titleEl.classList.remove("is-glinting");
-  subEl.textContent = exploring
-    ? page?.subtitle ?? "不是没答案，是材料还不够"
-    : primary?.subtitle ?? "";
-
-  const secondName = exploring ? "" : outcome.secondName;
-  if (secondName) {
-    secondEl.hidden = false;
-    secondEl.textContent = `也接近：${secondName}`;
-  } else {
-    secondEl.hidden = true;
-    secondEl.textContent = "";
-  }
-
-  const keywords = exploring ? [] : primary?.keywords ?? [];
+  subEl.textContent = model.subtitle;
+  const keywords = model.keywords;
   tagsEl.replaceChildren();
   for (const word of keywords) tagsEl.append(reportNode("span", undefined, word));
   tagsEl.hidden = keywords.length === 0;
@@ -4945,18 +4549,19 @@ function renderResultPage(outcome, options = {}) {
   const artLabel = illustrationLabel(artId);
   artEl.replaceChildren();
   artEl.insertAdjacentHTML("beforeend", illustrationMarkup(artId, artLabel));
-  artEl.append(reportNode("figcaption", undefined, "图版 01"));
   artEl.setAttribute("aria-label", artLabel);
   artEl.querySelector("svg, img")?.setAttribute("aria-hidden", "true");
 
-  portraitEl.textContent = exploring
-    ? "有些问题还没有发生，答案也就还没长出来。"
-    : primary?.portrait ?? "";
-  portraitEl.classList.toggle("a-portrait--scene", exploring);
-
-  const quote = exploring ? "现在能看见的，只是线索，不是定论。" : primary?.share ?? "";
-  quoteEl.hidden = !quote;
-  quoteEl.textContent = quote ? `「${quote}」` : "";
+  quoteEl.hidden = false;
+  quoteEl.textContent = `「${model.quote}」`;
+  const stars = reportById("stars");
+  stars.setAttribute("aria-label", `${model.stars} 星，满分 5 星`);
+  stars.replaceChildren();
+  for (let i=0; i<5; i++) {
+    const star = reportNode("i");
+    star.style.background = i < model.stars ? "currentColor" : "#d2bfb0";
+    stars.append(star);
+  }
 
   if (sealEl) sealEl.innerHTML = halfSealMarkup("letter__seal__svg");
 
@@ -4965,13 +4570,18 @@ function renderResultPage(outcome, options = {}) {
   result.dataset.branch = outcome.branch;
   result.dataset.mixed = outcome.mixed ? "1" : "0";
 
-  reportById("result-free").replaceChildren(buildFreeLayer(outcome, model));
-  const mount = reportById("report-more");
-  if (exploring) {
-    mount.replaceChildren();
-  } else {
-    mount.replaceChildren(buildPaidReport(outcome, false));
+  const [, match, mismatch] = typeTalk[model.id];
+  const pairing = reportNode("div", "pairing");
+  for (const [label, name] of [["最合拍", match], ["最不对付", mismatch]]) {
+    const line = reportNode("p", undefined, label);
+    line.append(reportNode("b", undefined, name));
+    pairing.append(line);
   }
+  reportById("result-free").replaceChildren(pairing, shareBlock(model));
+  const details = reportNode("details");
+  details.append(reportNode("summary", undefined, "展开完整解读"),
+    buildFreeLayer(outcome), buildPaidReport(outcome));
+  reportById("report-more").replaceChildren(details);
   const status = reportById("result-status");
   if (status) status.textContent = "";
 }
@@ -4994,7 +4604,21 @@ const optionsBox = byId("options");
 const previous = byId("previous");
 const next = byId("next");
 const qbody = byId("question-form");
-const ticks = byId("ticks");
+const ticks = quiz.querySelectorAll(".cg-ticks");
+const chapterNotes = {
+  10: "第一页写完了，你靠近一个人的方式有迹可循。",
+  20: "写到一半，你在关系里最在意什么，快写出来了。",
+  30: "最后一页，写完就可以封缄了。",
+};
+function updateProgress() {
+  ticks.forEach((bar, i) => {
+    const count = questions.slice(i*10, i*10+10).filter(q => answers[q.questionId]).length;
+    bar.value = count;
+    bar.style.setProperty("--cg-n", 10);
+    bar.style.setProperty("--cg-i", count);
+    bar.setAttribute("aria-label", `第 ${i+1} 章，已答 ${count} / 10`);
+  });
+}
 const checkGrid = byId("check-grid");
 const submit = byId("submit");
 const storageToggle = byId("storage-toggle");
@@ -5022,7 +4646,7 @@ function mediaMarkup(id, alt) {
 }
 
 function fillFigure(element, id, alt, withCaption) {
-  element.innerHTML = mediaMarkup(id, alt) + (withCaption ? "<figcaption>图版 01</figcaption>" : "");
+  element.innerHTML = mediaMarkup(id, alt);
   element.querySelector("svg, img")?.setAttribute("aria-hidden", "true");
   if (withCaption) element.setAttribute("aria-label", alt);
 }
@@ -5171,11 +4795,12 @@ function animateQuestion(dir, ghost) {
     const exit = ghost.animate([
       { opacity: 1, transform: "none" },
       { opacity: 0, offset: 0.3 },
-      { opacity: 0, transform: `translateX(${-dir * 24}px)` },
+      { opacity: 0, transform: `translateX(${-dir * 16}px)` },
     ], { duration, easing: MOTION_EASE, fill: "forwards" });
     exit.onfinish = () => { if (questionGhost === ghost) dropQuestionGhost(); };
   }
-  const from = dir ? `translateX(${dir * 28}px)` : "translateY(8px)";
+  // 入场位移留在手机页边距内。
+  const from = dir ? `translateX(${dir * 16}px)` : "translateY(8px)";
   for (const part of parts) {
     part.animate([
       { opacity: 0, transform: from },
@@ -5234,9 +4859,10 @@ function showQuestion(index, options = {}) {
   const dir = options.dir ?? 0;
   const ghost = dir && !motionReduced() ? snapshotQuestion() : null;
   const question = questions[index];
-  const selected = answers[question.questionId];
-
-  byId("chapter").textContent = question.chapter;
+  byId("chapter").textContent = `第 ${Math.floor(index/10)+1} 章 · 共 4 章　${question.chapter}`;
+  const note = byId("chapter-note");
+  note.textContent = chapterNotes[index] || "";
+  note.hidden = !note.textContent;
   byId("qno").textContent = `Q${String(index + 1).padStart(2, "0")}`;
   byId("footno").textContent = String(index + 1).padStart(2, "0");
   byId("scene").textContent = question.scene;
@@ -5244,13 +4870,7 @@ function showQuestion(index, options = {}) {
   byId("answer-hint").hidden = index !== 0;
   optionsBox.replaceChildren(...question.options.map((option, optionIndex) =>
     makeOption(question, option, optionIndex)));
-  const count = answeredCount();
-  ticks.max = questions.length;
-  ticks.value = count;
-  ticks.style.setProperty("--cg-n", questions.length);
-  ticks.style.setProperty("--cg-i", count);
-  ticks.textContent = `${count} / ${questions.length}`;
-  ticks.setAttribute("aria-label", `已答 ${count} / ${questions.length}`);
+  updateProgress();
   previous.disabled = index === 0;
   quiz.dataset.q = String(index + 1);
   updateNext();
@@ -5262,6 +4882,7 @@ function choose(optionId) {
   const question = questions[current];
   if (!question.options.some(option => option.optionId === optionId)) return;
   answers[question.questionId] = optionId;
+  updateProgress();
   updateNext();
   saveProgress();
   syncStorageUI();
